@@ -1,0 +1,20 @@
+{
+    "sectionMeta": {
+        "title": "Affirmation dose",
+        "description": "Words I keep coming back to."
+    },
+    "quotes": [
+        {
+            "id": "quote-1",
+            "text": "If you can't find it, make it.",
+            "author": "Me",
+            "context": "My Core Philosophy."
+        },
+        {
+            "id": "quote-2",
+            "text": "Do something your past self would be scared of.",
+            "author": "Unknown",
+            "context": "Quote I live by."
+        }
+    ]
+}

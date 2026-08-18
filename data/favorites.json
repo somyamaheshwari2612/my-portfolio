@@ -1,0 +1,50 @@
+{
+    "sectionMeta": {
+        "title": "Go-To's",
+        "description": "Tools and resources I rely on."
+    },
+    "favorites": [
+        {
+            "id": "fav-gemini",
+            "title": "Google Gemini",
+            "category": "AI Assistant",
+            "url": "https://gemini.google.com",
+            "why": "Really powerful and logical when it comes to solving and explaining maths."
+        },
+        {
+            "id": "fav-antigravity",
+            "title": "Antigravity",
+            "category": "AI Coding Assistant",
+            "url": "",
+            "why": "I don't really know what to say, it just helps me in every way possible though. When I did not know much tech stack, through iterations I achieved the desired results."
+        },
+        {
+            "id": "fav-chatgpt",
+            "title": "ChatGPT",
+            "category": "AI Assistant",
+            "url": "https://chatgpt.com",
+            "why": "Everybody knows why. ChatGPT encourages me and boosts my confidence, even for stuff I probably shouldn't try. Somehow, it gives me the push to do things that seem impossible but can be achieved with a little effort. "
+        },
+        {
+            "id": "fav-w3schools",
+            "title": "w3schools",
+            "category": "Learning",
+            "url": "https://www.w3schools.com/",
+            "why": "Go-To for easy and clear documentations. Your best friend for engineering."
+        },
+        {
+            "id": "fav-geeksforgeeks",
+            "title": "GeeksforGeeks",
+            "category": "Learning",
+            "url": "https://www.geeksforgeeks.org/",
+            "why": "Because in a hackathon hosted by them, my team made it to the top 10."
+        },
+        {
+            "id": "fav-hackerrank",
+            "title": "HackerRank",
+            "category": "Practice",
+            "url": "https://www.hackerrank.com/",
+            "why": "Maybe because the questions here are easier than leetcode and doable in one try 💀"
+        }
+    ]
+}

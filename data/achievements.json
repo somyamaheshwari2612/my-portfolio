@@ -1,0 +1,95 @@
+{
+    "sectionMeta": {
+        "title": "Milestones",
+        "description": "Things I'm proud of."
+    },
+    "categories": [
+        {
+            "id": "ach-cat-academic",
+            "name": "Academic",
+            "achievements": [
+                {
+                    "id": "ach-class12",
+                    "title": "Class 12 English — Perfect Score",
+                    "date": "2025-05-13",
+                    "description": "I was really very happy to see my English scores that day. If my grandfather was alive, he would have been the happiest man in this Universe that day."
+                },
+                {
+                    "id": "ach-btech",
+                    "title": "Started B.Tech (Hons.) CSE - AI & Analytics",
+                    "date": "2025-08-18",
+                    "description": "Offically started my UG Course"
+                }
+            ]
+        },
+        {
+            "id": "ach-cat-project",
+            "name": "Project",
+            "achievements": [
+                {
+                    "id": "ach-first-web",
+                    "title": "Built first web project",
+                    "date": "2026-03",
+                    "description": "The time DeluluDose came into existence"
+                },
+                {
+                    "id": "ach-first-ai",
+                    "title": "Built first AI project",
+                    "date": "2026-05",
+                    "description": "I added AI features to DeluluDose to level it up!",
+                    "relatedIds": [
+                        "project-deluludose"
+                    ]
+                },
+                {
+                    "id": "ach-built-anvay",
+                    "title": "Built Anvay",
+                    "date": "2026-06",
+                    "description": "Built its V1 for Google x Kaggle Capstone",
+                    "relatedIds": [
+                        "exp-anvay"
+                    ]
+                },
+                {
+                    "id": "ach-portfolio",
+                    "title": "Built portfolio system",
+                    "date": "2026-07-03",
+                    "description": "Started building it, it might be completed when I would be gone 🥀"
+                }
+            ]
+        },
+        {
+            "id": "ach-cat-competition",
+            "name": "Competition",
+            "achievements": [
+                {
+                    "id": "ach-kaggle-capstone",
+                    "title": "Kaggle Capstone Submission (Anvay V1)",
+                    "date": "2026-06",
+                    "description": "Built Anvay as my capstone project, combining multiple AI agents for Hindi writing and learning.",
+                    "relatedIds": [
+                        "exp-anvay"
+                    ]
+                },
+                {
+                    "id": "ach-hackathon",
+                    "title": "TRAE Re Vibe Hackathon at GFG office",
+                    "date": "2026-04-28",
+                    "description": "From confusion to clarity… and somehow, to the Top 10. We built Praman (प्रमाण) — a platform that turns scattered civic complaints into collective proof and public accountability. What started as “we just want to build something meaningful” turned into a system that asks a simple question: If multiple people see the same problem… why is it still ignored?"
+                }
+            ]
+        },
+        {
+            "id": "ach-cat-career",
+            "name": "Career",
+            "achievements": [
+                {
+                    "id": "ach-first-internship",
+                    "title": "First internship",
+                    "date": "2026-07-01",
+                    "description": "Machine Learning Engineering Intern at FlyRank AI for July Cohort"
+                }
+            ]
+        }
+    ]
+}

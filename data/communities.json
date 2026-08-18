@@ -1,0 +1,24 @@
+{
+  "sectionMeta": {
+    "title": "Circles",
+    "description": "Where I hang out and contribute."
+  },
+  "communities": [
+    {
+      "id": "comm-kaggle",
+      "name": "Kaggle",
+      "role": "Member",
+      "description": "Participated in the Google x Kaggle 5 days intensive vibe coding program.",
+      "link": "",
+      "relatedIds": []
+    },
+    {
+      "id": "comm-gdc",
+      "name": "Google Developer Community",
+      "role": "Member",
+      "description": "Just observing and learning from the community.",
+      "link": "",
+      "relatedIds": []
+    }
+  ]
+}

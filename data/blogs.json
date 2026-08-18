@@ -1,0 +1,15 @@
+{
+    "sectionMeta": {
+        "title": "Thoughts",
+        "description": "Writing about code, design, and building things."
+    },
+    "blogs": [
+        {
+            "id": "blog-1",
+            "title": "My first thought",
+            "date": "July 4, 2026",
+            "summary": "This is a placeholder blog post. Once I start writing, my actual posts will appear here.",
+            "tags": ["Writing", "Testing"]
+        }
+    ]
+}

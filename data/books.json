@@ -1,0 +1,24 @@
+{
+    "sectionMeta": {
+        "title": "Bookshelf",
+        "description": "Words that shifted my perspective."
+    },
+    "books": [
+        {
+            "id": "book-1",
+            "title": "The Hidden Hindu Trilogy",
+            "author": "Akshat Gupta",
+            "status": "Read",
+            "rating": "4.8/5",
+            "review": "A thrilling blend of Indian mythology, science fiction, and philosophy. I got to know a lot about our history and culture. Some stuff was made up, but the facts that were real, blew up my mind and I wonder if there is a sequel to it."
+        },
+        {
+            "id": "book-2",
+            "title": "Days at the Morisaki Bookshop",
+            "author": "Satoshi Yagisawa",
+            "status": "Read",
+            "rating": "4.9/5",
+            "review": "I found peace in this book. It made me realize the beauty of silence and the importance of human connection. It somehow deepened the sense of being a cat-person, getting attached to places and acknowledging it."
+        }
+    ]
+}

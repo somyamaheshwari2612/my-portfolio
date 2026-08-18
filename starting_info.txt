@@ -1,0 +1,590 @@
+I think this deserves to be treated like a product, not a portfolio. If we rush into UI, we'll end up redesigning it every few months. If we build the foundation first, the UI becomes just another "view" of your data.
+
+Here's the roadmap I'd follow.
+
+🎯 Vision
+
+Create an interactive digital identity that showcases not only what Somya has built, but how she thinks, learns, experiments, and evolves.
+
+Core Principles
+Story first, portfolio second.
+Teaser first, details on demand.
+Data-driven architecture (JSON-first).
+Searchable knowledge base.
+Mobile-first exploration.
+Memorable over flashy.
+Every element should answer "Why should I remember this person?"
+Phase 0 — Brand Discovery (Before Writing Code)
+
+Goal: Decide the personality of the website.
+
+Deliverables:
+
+Theme
+Tone
+Visual direction
+Core philosophy
+Target audience
+
+Example questions we'll answer:
+
+If the website were a person, how would it speak?
+Minimal or playful?
+Dark or light?
+Calm or energetic?
+Professional or experimental?
+How should a recruiter feel after leaving?
+
+Output:
+
+Brand Guide.md
+Phase 1 — Content Architecture (Most Important)
+
+This is where we don't touch React.
+
+We only think.
+
+We list everything that exists.
+
+Projects
+
+Ideas
+
+Experiments
+
+Timeline
+
+Achievements
+
+Blogs
+
+Books
+
+Quotes
+
+Skills
+
+Technologies
+
+Photos
+
+Contact
+
+Resume
+
+Learning
+
+Communities
+
+Hackathons
+
+Current Focus
+
+Failures
+
+Decision Logs
+
+Bookmarks
+
+People
+
+FAQs
+
+Then...
+
+We decide relationships.
+
+Example:
+
+Project
+│
+├── Technologies
+├── Timeline
+├── Lessons
+├── Blog
+├── Gallery
+├── GitHub
+└── Related Ideas
+
+Think of it as designing your own mini database.
+
+Phase 2 — Data Layer (JSON)
+
+Probably the most satisfying phase.
+
+data/
+
+profile.json
+
+projects.json
+
+timeline.json
+
+ideas.json
+
+learning.json
+
+skills.json
+
+favorites.json
+
+books.json
+
+achievements.json
+
+socials.json
+
+faqs.json
+
+quotes.json
+
+experiments.json
+
+communities.json
+
+links.json
+
+Every item gets IDs.
+
+Everything becomes connected.
+
+Example:
+
+Anvay
+
+↓
+
+Language AI
+
+↓
+
+Hindi
+
+↓
+
+Hackathon
+
+↓
+
+Blog
+
+↓
+
+Timeline
+
+↓
+
+Current Focus
+
+The site is now a graph.
+
+Phase 3 — UX Planning
+
+Before UI.
+
+We answer
+
+"What journey should different visitors take?"
+
+Visitor Types
+
+Recruiter
+
+↓
+
+Wants
+
+Resume
+Skills
+Projects
+Contact
+
+Developer
+
+↓
+
+Wants
+
+GitHub
+Tech stack
+Architecture
+Source code
+
+Friend
+
+↓
+
+Wants
+
+About
+Photos
+Fun facts
+
+Hackathon Judge
+
+↓
+
+Wants
+
+Demos
+Videos
+Case studies
+
+Each gets their own ideal path.
+
+Phase 4 — Wireframes
+
+Black and white.
+
+No colors.
+
+Just structure.
+
+We'll design:
+
+Landing
+Sidebar
+Search
+Project page
+Timeline
+Idea page
+Journal
+Mobile navigation
+Phase 5 — Visual Identity
+
+Now the fun starts.
+
+We'll decide
+
+Typography
+
+Spacing
+
+Color palette
+
+Cards
+
+Animations
+
+Icons
+
+Illustrations
+
+Photography style
+
+Background effects
+
+Scrollbar
+
+Cursor
+
+Transitions
+
+Nothing gets built before this.
+
+Phase 6 — Component Library
+
+Instead of pages...
+
+Build reusable pieces.
+
+Examples
+
+Hero
+
+Section
+
+Project Card
+
+Idea Card
+
+Timeline Node
+
+Quote Block
+
+Search Result
+
+Command Palette
+
+Gallery
+
+Technology Badge
+
+Stat Card
+
+Notebook
+
+Decision Card
+
+Current Status
+
+Book Card
+
+Now pages become Lego.
+
+Phase 7 — Homepage (The Trailer)
+
+The homepage should answer in under a minute:
+
+Who is she?
+
+↓
+
+What is she building?
+
+↓
+
+Why is she interesting?
+
+↓
+
+Can I trust her?
+
+↓
+
+How do I contact her?
+
+Not
+
+"Here's everything."
+
+Phase 8 — Deep Dive Pages
+
+Every preview gets expanded.
+
+Project
+
+↓
+
+Problem
+
+↓
+
+Journey
+
+↓
+
+Architecture
+
+↓
+
+Screenshots
+
+↓
+
+Lessons
+
+↓
+
+Future
+
+Same for ideas.
+
+Same for blogs.
+
+Same for timeline.
+
+Phase 9 — Search System
+
+This is where it becomes fun.
+
+Search isn't
+
+Pages
+
+It's
+
+Everything.
+
+Example
+
+Search
+
+Hindi
+
+Results
+
+Projects
+
+Timeline
+
+Ideas
+
+Books
+
+Technologies
+
+Journal
+
+Quotes
+
+Everything connected.
+
+Phase 10 — Delight Features
+
+Only after everything works.
+
+Ideas we already approved:
+
+✅ Sidebar
+
+✅ Search
+
+✅ Ctrl + K shortcut
+
+✅ Mobile search
+
+✅ Featured previews
+
+Potential additions:
+
+Reading progress for long case studies
+"Related items" on every page
+Recently updated section
+Random idea button
+Smooth transitions
+Keyboard navigation
+Shareable deep links
+
+Notice these improve usability, not just aesthetics.
+
+Phase 11 — Polish
+
+Accessibility
+
+Performance
+
+SEO
+
+Responsive design
+
+Metadata
+
+Social preview
+
+Analytics
+
+404 page
+
+Favicon
+
+Sitemap
+
+RSS (if you blog)
+
+Phase 12 — Continuous Evolution
+
+This website is never "finished."
+
+Instead:
+
+Version 1.0
+
+↓
+
+New project
+
+↓
+
+Version 1.1
+
+↓
+
+New blog
+
+↓
+
+Version 1.2
+
+↓
+
+New timeline entry
+
+↓
+
+Version 1.3
+
+The portfolio becomes a living system.
+
+Folder Structure (Eventually)
+portfolio/
+
+app/
+
+components/
+
+data/
+
+public/
+
+styles/
+
+hooks/
+
+lib/
+
+types/
+
+content/
+
+assets/
+
+docs/
+What We'll Produce Along the Way
+Brand Guide
+
+Information Architecture
+
+JSON Schema
+
+Wireframes
+
+Design System
+
+Component Library
+
+Homepage
+
+Search Engine
+
+Project Templates
+
+Case Study Template
+
+Timeline
+
+Journal
+
+Deployment
+
+Maintenance Guide
+The End Goal
+
+Imagine someone opening the site.
+
+0–15 seconds: They know who you are and what kind of problems excite you.
+
+15–60 seconds: They see one or two standout projects and understand your current direction.
+
+1–5 minutes: They realize you're not just collecting projects—you think systematically, document your work, and keep learning.
+
+5–20 minutes: If they're genuinely interested, they can dive into rich case studies, browse ideas, explore timelines, follow connections between projects, and come away feeling like they understand how your mind works, not just what languages you know.
+
+One thing I'd add to our plan
+
+I'd create a file before everything else called:
+
+north_star.md
+
+This isn't for visitors—it's for us.
+
+It contains a handful of principles that every design decision must satisfy. Something like:
+
+Every page teaches something about me.
+The homepage intrigues; inner pages explain.
+Data is the source of truth; UI is a view.
+Every piece of content should be discoverable through search.
+Depth is optional, never forced.
+If a feature doesn't help someone understand my work or thinking, it doesn't belong.
+
+Whenever we're unsure about adding a section, an animation, or a feature, we can compare it against this document. If it supports the North Star, it stays. If it doesn't, we leave it out. I think that single file will keep the entire project coherent as it grows.

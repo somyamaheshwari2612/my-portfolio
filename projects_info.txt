@@ -1,0 +1,414 @@
+DeluluDose
+DeluluDose ✨
+DeluluDose is a Gen Z-themed web application that serves up unhinged, clever, and emotionally intelligent content. Whether you need a sassy affirmation, a chaotic horoscope, or a reality-check roast, DeluluDose has you covered.
+
+Built with React, Vite, Tailwind CSS, and powered by Google's Gemini 3.1 Flash Lite model.
+
+Features
+🔮 Custom Affirmations: Get personalized, emotionally accurate affirmations based on your mood and keywords. No toxic positivity, just vibes.
+🌌 Unhinged Horoscopes: Daily zodiac readings that feel like a fortune cookie written after a 6-hour doom-scrolling session.
+🔥 Roast or Toast: Tell us your situation, and get a surgical roast calling out your delulu behavior, paired with a toast celebrating your chaotic courage.
+Tech Stack
+Frontend: React 19, Vite, Tailwind CSS v4, Framer Motion
+AI Integration: Google Gemini API (gemini-3.1-flash-lite)
+Backend/API: Serverless API Routes
+Getting Started
+Prerequisites
+Node.js (v18 or newer recommended)
+A Google Gemini API Key
+Installation
+Clone the repository:
+
+git clone <your-repo-url>
+cd affirmation-app
+Install dependencies:
+
+npm install
+Set up your environment variables: Create a .env.local file in the root directory and add your Gemini API key:
+
+GEMINI_API_KEY=your_gemini_api_key_here
+Start the development server:
+
+npm run dev
+Open your browser and navigate to http://localhost:5173.
+
+Environment Variables
+Variable	Description
+GEMINI_API_KEY	Your Google Gemini API Key used for generating the AI content.
+Scripts
+npm run dev - Starts the Vite development server.
+npm run build - Builds the app for production.
+npm run lint - Runs ESLint to check for code quality.
+npm run preview - Previews the production build locally.
+License
+This project is open-source and available under the MIT License.
+
+Somy Panchang
+सौम्य पंचांग (Somy Panchang)
+A modern, high-precision Hindu Panchang web application built with Next.js, featuring an offline-first architecture, elegant Devanagari typography, and accurate astronomical calculations based on the Lahiri (Chitra Paksha) Ayanamsa.
+
+✨ Features
+Offline-First Data Engine: Generates decades of Panchang data (2015–2045) into static JSON files. This ensures lightning-fast load times and complete functionality without relying on slow external APIs.
+High-Precision Astronomy: Implements Jean Meeus' Astronomical Algorithms to calculate true geocentric planetary positions, ensuring Tithi and Nakshatra boundaries are incredibly accurate.
+Dynamic Dual-Tithi Support: Seamlessly handles days where two Tithis occur, perfectly mapping "Next Tithi End" (nte) into the UI without confusion.
+Adhik Maas & Anomalies: Automatically detects Tithi Kshaya (skipped), Tithi Vriddhi (extended), and Adhik Maas (leap months), reflecting them gracefully in the UI.
+Festivals & Vrats: Built-in registry covering major national and regional Hindu festivals, complete with importance weighting and dynamic display icons.
+Modern UI: Built with Tailwind CSS and Framer Motion for a sleek, glassmorphic design that feels premium, fast, and native.
+🚀 Getting Started
+1. Install Dependencies
+npm install
+2. Generate the Panchang Data
+Before running the frontend, you must generate the core JSON data files. This step computes the astronomical data for the configured years (e.g., 2015-2045).
+
+npm run generate
+3. Run the Development Server
+npm run dev
+Navigate to http://localhost:3000 to view the application.
+
+🛠️ Architecture
+scripts/generate-panchang/: The Node.js data generation pipeline. It uses pure astronomical math (astronomy.mjs) to calculate planetary positions and exports them as compressed, static JSON arrays to public/data/panchang/.
+src/lib/panchang/: The frontend hydration layer. It fetches the compressed JSON payloads (loader.ts) and inflates them into rich TypeScript objects (resolver.ts) that the UI components consume.
+src/components/panchang/: Dedicated UI components for displaying Tithis, Nakshatras, Yogas, and dynamic sharing cards.
+🌿 Technical Stack
+Framework: Next.js 15 (App Router)
+Styling: Tailwind CSS + Vanilla CSS (for custom glass effects and variables)
+Animations: Framer Motion
+Icons: Lucide React
+Typography: Inter (Latin) & Noto Sans Devanagari (Hindi)
+📝 License
+Proprietary / Custom License. All rights reserved.
+
+Saral-Niti
+🇮🇳 Saral Niti
+Government Schemes Discovery Platform
+Bridging the gap between citizens and government schemes through a simple, searchable platform.
+
+Live App Run Tests License: MIT
+
+Python Flask MongoDB Bootstrap Groq Render
+
+Built with ❤️ by a team of 4 — GLA University, Mathura
+
+📑 Table of Contents
+About the Project
+Live Demo
+Features
+Tech Stack
+Team & Responsibilities
+Project Structure
+API Endpoints
+Getting Started Locally
+Testing
+Roadmap
+License
+📖 About the Project
+India has 3,000+ central and state government welfare schemes — yet a large share of eligible citizens never discover them because existing portals are complex and hard to navigate.
+
+Saral Niti (Hindi for "Simple Policy") solves this by offering:
+
+A clean, searchable scheme browser
+Category-based filtering
+A conversational chatbot for guided discovery
+An AI-powered tool to flag fake scheme URLs and documents
+🌐 Live Demo
+🔗 saral-niti-backend.onrender.com
+
+⚠️ Hosted on Render's free tier — the first request after a period of inactivity may take ~50 seconds while the server spins up.
+
+✨ Features
+Feature	Description
+🔍 Search & Filter	Real-time keyword search and 10-category filtering across 50+ schemes
+📋 Scheme Details	Eligibility, benefits, ministry, and direct apply links in a modal view
+🤖 Chatbot	Rule-based assistant that recommends schemes based on user intent
+🛡️ Fraud Detector	Groq (LLaMA 3.3 70B)-powered URL & document checker — flags REAL / FAKE / SUSPICIOUS
+🌙 Dark Mode	Toggle with preference saved across sessions
+📱 Responsive UI	Fully usable on mobile and desktop
+🛠️ Tech Stack
+Frontend HTML5 · CSS3 · Bootstrap 5 · Vanilla JavaScript
+
+Backend Python 3 · Flask · Flask-Blueprints · Gunicorn
+
+Database MongoDB Atlas · PyMongo
+
+AI / LLM Groq API — LLaMA 3.3 70B
+
+DevOps GitHub Actions (CI) · Render · pytest
+
+🧑‍💻 Team & Responsibilities
+Name	Role	Branch	Key Contributions
+Savita	Backend Developer	backend	Flask app, REST API routes, MongoDB connection
+Aryan Singhal	Database Engineer	database	MongoDB schema design, seed script, data layer, unit tests, CI/CD pipeline
+Dushyant Sharma	Frontend Developer	frontend	UI/UX, Bootstrap components, dark mode, fraud detector UI
+Somya Maheshwari	Deployment & Integration	deployment	Chatbot, Render deployment, repo management
+📁 Project Structure
+Saral-Niti/
+├── .github/
+│   └── workflows/
+│       └── test.yml         # CI — runs pytest on every push
+├── backend/
+│   ├── data/                 # JSON dataset (local backup of schemes)
+│   ├── models/                # Database schema definitions
+│   ├── routes/                 # API route blueprints
+│   ├── scripts/                 # DB seed scripts
+│   ├── static/                  # CSS + JS assets
+│   ├── templates/               # Jinja2 HTML templates
+│   ├── tests/                   # pytest unit tests
+│   ├── app.py                   # Flask entry point
+│   ├── Procfile                 # Render start command
+│   └── requirements.txt
+├── docs/                     # API docs + setup guide
+├── .gitignore
+├── LICENSE
+└── README.md
+📡 API Endpoints
+Method	Endpoint	Description
+GET	/api/schemes	Get all schemes
+GET	/api/schemes/:id	Get one scheme by ID
+GET	/api/search?q=	Search schemes by keyword
+GET	/api/filter?category=	Filter schemes by category
+POST	/api/chatbot	Chatbot reply
+POST	/api/detect-url	Fake URL detector
+POST	/api/detect-file	Fake document detector
+🚀 Getting Started Locally
+1. Clone the repository
+
+git clone https://github.com/somyamaheshwari2612/Saral-Niti.git
+cd Saral-Niti/backend
+2. Install dependencies
+
+pip install -r requirements.txt
+3. Set up environment variables
+
+Create a .env file in the backend/ folder:
+
+MONGO_URI=your_mongodb_atlas_connection_string
+GROQ_API_KEY=your_groq_api_key
+4. Run the app
+
+python app.py
+App will be live at http://127.0.0.1:5000
+
+💡 If MongoDB connection fails, check that your network allows port 27017 — some college/office WiFi networks block it. Try a mobile hotspot or VPN.
+
+🧪 Testing
+Unit tests are written with pytest and run automatically via GitHub Actions on every push to main.
+
+Run tests locally:
+
+cd backend
+python -m pytest tests/test_api.py -v
+🗺️ Roadmap
+ Expand database from 50 to 700+ schemes
+ Live API integration (Data.gov.in)
+ Multilingual support (Hindi + regional languages)
+ Personalized eligibility checker
+ React Native / Flutter mobile app
+ State-level scheme coverage
+📄 License
+This project is licensed under the MIT License — see the LICENSE file for details.
+
+Made with 🧡 for the citizens of India
+
+OhMyPy
+OhMyPy ✨
+An emotionally intelligent Python coding playground.
+
+OhMyPy is an interactive, browser-based Python learning environment designed to make coding fun, engaging, and personal. Built with Next.js, it features an in-browser Python runtime and an AI companion named Pyaara to help you learn, debug, and write Python code.
+
+🚀 Features
+In-Browser Python Execution: Powered by Pyodide, run Python code directly in your browser without any setup.
+Pyaara, Your AI Buddy: An AI companion that helps you learn Python. Switch between different personas like "Teacher", "Roast", or even an "Anime Protagonist"!
+Quests & XP: Complete coding quests to earn XP and build your programming streak.
+Moments & Achievements: Track your learning milestones and unlock special moments.
+Interactive Playground: A full-featured code editor using Monaco Editor with a sleek, transparent theme and a modern UI.
+Docs & Settings: Built-in documentation dashboard and customizable settings for a personalized experience.
+🛠️ Tech Stack
+Framework: Next.js (App Router)
+UI/Styling: React, TailwindCSS
+Code Editor: @monaco-editor/react
+Python Runtime: Pyodide
+AI Integrations: @google/generative-ai
+Analytics: @vercel/analytics
+💻 Getting Started
+First, clone the repository and install the dependencies:
+
+npm install
+# or
+yarn install
+# or
+pnpm install
+Then, run the development server:
+
+npm run dev
+# or
+yarn dev
+# or
+pnpm dev
+Open http://localhost:3000 with your browser to see the result.
+
+📂 Project Structure
+src/app/ - Next.js application routes and core layout.
+src/components/ - Reusable UI components like CodeEditor, QuestsDashboard, InteractiveBackground, etc.
+src/utils/ - Helper functions for memory (streak/XP tracking) and moments.
+src/hooks/ - Custom React hooks, including usePyodide for Python execution.
+🤝 Contributing
+Contributions are welcome! Feel free to open issues or submit pull requests. Let's make learning Python a delightful experience for everyone.
+
+📄 License
+This project is licensed under the MIT License. See the LICENSE file for more details.
+
+Cozync
+Cozync ✦
+Cozync is a cozy, visual life-logging web app for remembering your days in a way that feels warm, personal, and human.
+
+Instead of treating journaling like a productivity chore, Cozync turns daily moods, tiny wins, notes, and memories into a calm scrapbook you can revisit over time. It is built for people who want to capture their life gently — without pressure, without judgment, and without needing to sign in first.
+
+✨ What Cozync does
+Track your days with a calendar-based journal experience
+Log moods, notes, wins, and small moments of progress
+Add stickers and unlock new visual collections as your story grows
+Build streaks and reflect on your consistency over time
+Keep everything local and personal, with a soft, cozy interface
+🌿 Core features
+Daily entry logging with mood and note support
+Calendar view for browsing past days and memories
+Sticker collection system with unlockable packs
+Streak tracking for journaling and mood logging
+A warm, scrapbook-like UI designed to feel comforting rather than clinical
+Local-first data persistence using IndexedDB via Dexie
+🛠️ Tech stack
+Framework: Next.js 16
+UI: React 19, TypeScript
+Styling: Tailwind CSS
+Animation: Framer Motion
+State management: Zustand
+Local database: Dexie
+🚀 Getting started
+Clone the repository and install dependencies:
+
+npm install
+Start the development server:
+
+npm run dev
+Then open http://localhost:3000 in your browser.
+
+📦 Project structure
+src/app/ — app routes and main pages
+src/components/ — UI components for the calendar, journal entry experience, stickers, and modals
+src/store/ — Zustand stores for entries, user metadata, and stickers
+src/db/ — database schema and local persistence setup
+src/lib/ — helpers for dates, streaks, and unlock logic
+🧠 How it works
+Cozync stores your entries locally in the browser so you can start journaling immediately. Each day can hold a mood, notes, wins, and stickers, and the app uses those entries to build a visual record of your life over time.
+
+🤝 Contributing
+Contributions are welcome. If you have ideas for new features, visual improvements, or better journaling flows, feel free to open an issue or submit a pull request.
+
+📄 License
+This project is licensed under the MIT License. See the LICENSE file for more details.
+
+Anvay
+Anvay (अन्वय) 🚀
+Problem
+Hindi writing tools are weak. Existing solutions are either literal translators that break grammar rules, basic spell checkers that ignore context, or generic LLM wrappers that hallucinate matras and genders. They fail to understand the cultural nuance, everyday conversational flow (Hinglish), and the specific pain points of non-native or practicing Hindi speakers.
+
+Solution
+Anvay is the answer. It is an intelligent, multi-agent AI language platform designed to help Hindi speakers write better, learn grammar, improve communication, and gain confidence in their language. Built for scale, it doesn't just fix grammar—it acts as an adaptive AI Coach that explains mistakes, adapts to your style, and learns from community feedback.
+
+Architecture
+Anvay uses a highly modular, event-driven orchestration layer based on a Coordinator + Agents pattern. The frontend sends a single unified payload to the backend, where the Coordinator determines the optimal execution path.
+
+                +------------+
+                |   React UI |
+                +------+-----+
+                       |
+                       V
+              +--------+--------+
+              | Coordinator     |
+              | Agent           |
+              +---+----+----+---+
+                  |    |    |
+                  V    V    V
+           Grammar Style Explain
+            Agent   Agent  Agent
+                  |
+                  V
+            Translation
+               Agent
+                  |
+                  V
+            Practice Agent
+Features
+Grammar: Aggressively detects spelling (Vartani), diacritic (Matra), and gender agreement mistakes.
+Translation: Context-aware natural and literal translation, including Hinglish to pure Hindi conversion.
+Practice: Generates targeted vocabulary and grammar exercises based on your recent mistakes and saved dictionary words.
+Dictionary: A built-in smart dictionary that explains words, provides synonyms, and allows you to save vocabulary for future practice.
+Community Knowledge: Assigns reliability statuses (🥇 Highly Trusted, ⚖️ Contested) based on real human interaction, displaying exact vote tallies for complete transparency.
+Screenshots
+(Insert your screenshots here) Anvay Screenshot 1 Anvay Screenshot 2 Anvay Screenshot 3
+
+Future Work
+Fine-tuning: Use the rich, user-generated dataset to fine-tune a specialized, low-latency Hindi LLM.
+RAG (Retrieval-Augmented Generation): Implement RAG to pull in complex Hindi grammar rules and literature examples on the fly.
+Community Dataset: Open-source the anonymized feedback dataset to help researchers and developers build better Indic language tools.
+🛠️ Tech Stack
+Frontend: React (Vite), TypeScript, Vanilla CSS (Premium Glassmorphism & Neumorphic Design)
+Backend: Python, FastAPI, SQLAlchemy
+Database: SQLite (Local first, perfectly structured for future RAG / Fine-tuning extraction)
+AI Models: Google Gemini (Orchestration & Generation)
+🚀 Local Development Setup
+1. Clone & Environment
+git clone https://github.com/yourusername/anvay.git
+cd anvay
+2. Backend Setup
+# Set up Python virtual environment
+python -m venv venv
+source venv/bin/activate  # On Windows: venv\Scripts\activate
+
+# Install dependencies
+pip install -r backend/requirements.txt
+
+# Set your API keys in the root .env file
+# GEMINI_API_KEY=your_key_here
+
+# Run the FastAPI server
+uvicorn backend.main:app --reload
+3. Frontend Setup
+cd frontend
+npm install
+npm run dev
+
+Butterfly-Paradox
+🦋 Butterfly Paradox
+Cataloguing Impossible Histories
+
+A Temporal Experiment by Somya Maheshwari
+
+Overview
+Butterfly Paradox is an interactive alternate-history archive powered by Generative AI. It allows users to simulate how a single point of divergence (e.g., "What if electricity was never discovered?") spirals into an entirely new timeline of human history.
+
+Users can browse deep-time events, dive into specific eras to interrogate hallucinated historical figures, rewrite the very fabric of reality, and push the timeline to its absolute breaking point.
+
+Features
+Temporal Reconstruction: Enter any "Point of Divergence" and watch the AI generate an entirely new timeline, complete with a unique Reality ID, dominant species, and stability metrics.
+Master Timeline: A beautifully rendered, horizontally scrolling interface that lets you explore decades of alternate history.
+Era Diving: Click into any generated era and actively interrogate the historical figures responsible for shaping that reality.
+Reality Rewriting: Not happy with how history unfolded? Rewrite it. Inject a new variable into the timeline and watch the AI seamlessly recalculate the future.
+Infinite Extension & Collapse: Push the reality further into the unknown. Generating new events slowly corrupts the stability of the timeline, resulting in haunting audiovisual glitches until the entire reality suffers a Temporal Cascade Failure.
+Dossier Export: Capture stylized, glitch-art PNG dossiers of your favorite alternate realities.
+Technology Stack
+Frontend: React, Vite, Framer Motion
+AI Integration: Google Gemini 1.5 Flash / Groq LLaMA 3
+Audio Engine: Custom Web Audio API Synthesizer (Real-time dynamic drone, UI interaction chimes, and procedural glitching)
+Export Engine: html-to-image for preserving complex CSS backdrops and glassmorphism
+Installation
+Clone the repository
+Install dependencies:
+npm install
+Set up your .env file with your API keys:
+VITE_GEMINI_API_KEY=your_gemini_key_here
+VITE_GROQ_API_KEY=your_groq_key_here
+Start the temporal engine:
+npm run dev
+“Be cautious, stranger. For in this era, knowledge is a currency that can be both power and poison.”
+

@@ -1,0 +1,142 @@
+{
+    "sectionMeta": {
+        "title": "Evolution",
+        "description": "The journey so far—milestones, pivots, and moments that shaped my thinking."
+    },
+    "events": [
+        {
+            "id": "timeline-1",
+            "date": "2026-06",
+            "title": "Started building Anvay",
+            "description": "Realized that Hindi needed an upgradation in terms of learning and natural translation, and so does hindi speakers.",
+            "category": "project",
+            "importance": "major",
+            "tags": [
+                "AI",
+                "Language",
+                "Multi-Agent",
+                "Hindi"
+            ],
+            "relatedIds": [
+                "project-anvay"
+            ],
+            "reflection": "This made me realize how different AI models have different reasoning capacities. After Anvay, I never thought of using just any model because of their generous rate limits, I started using them for their capabilities.",
+            "link": "https://anvayai.vercel.app/"
+        },
+        {
+            "id": "timeline-2",
+            "date": "2026-05",
+            "title": "Started building OhMyPy",
+            "description": "It was getting hard for me to teach my sister python because from my perspective, the basics looked like child's play and insignificant. So I built something for beginngers like my sister. People who were new to the world of coding.",
+            "category": "project",
+            "importance": "major",
+            "tags": [
+                "AI",
+                "Python",
+                "OhMyPy",
+                "project"
+            ],
+            "relatedIds": [],
+            "reflection": "This made me realize how important is to get the right studying approach and guidance at the right time. After OhMyPy, I never thought of overlooking even the smallest, seemingly harmless errors.",
+            "link": "https://ohmypy.vercel.app/"
+        },
+        {
+            "id": "timeline-3",
+            "date": "2023-08",
+            "title": "Wrote my first line of Code in Python",
+            "description": "I was 16 then, and I never gave it a thought that languages other than python could also exist. I was fascinated.",
+            "category": "milestone",
+            "importance": "major",
+            "tags": [
+                "Python",
+                "Programming",
+                "Milestone",
+                "Project"
+            ],
+            "relatedIds": [],
+            "reflection": "This made me realize how beautiful is the world of what I stepped into. I never thought that python's sets were so powerful that they were used in AI."
+        },
+        {
+            "id": "timeline-4",
+            "date": "2026-03",
+            "title": "Built DeluluDose",
+            "description": "DeluluDose was a dream come true, I vaguely had the idea of positive affirmations app when I started University, and I finally put it into action as DeluluDose.",
+            "category": "project",
+            "importance": "major",
+            "tags": [
+                "AI",
+                "DeluluDose",
+                "project"
+            ],
+            "relatedIds": [
+                "project-deluludose"
+            ],
+            "reflection": "This was my first ever AI project. I had never built something like this before and I was really proud of myself.I was really fascinated, though none of my elders understood it, and I did not get the expected response. After DeluluDose, I realized, if you are building in public, you gotta build for public as well.",
+            "link": "https://delulu-dose.vercel.app/"
+        },
+        {
+            "id": "timeline-5",
+            "date": "2026-05",
+            "title": "Built Somy Panchang",
+            "description": "Created a modern, offline-first Hindu Panchang web application with high-precision astronomy.",
+            "category": "project",
+            "importance": "major",
+            "tags": [
+                "Utility",
+                "Culture"
+            ],
+            "relatedIds": [
+                "project-somy-panchang"
+            ],
+            "link": "https://somypanchang.vercel.app/"
+        },
+        {
+            "id": "timeline-6",
+            "date": "2026-05",
+            "title": "Built Butterfly Paradox",
+            "description": "Created an interactive alternate-history archive powered by Generative AI.",
+            "category": "project",
+            "importance": "major",
+            "tags": [
+                "AI",
+                "Experiment"
+            ],
+            "relatedIds": [
+                "project-butterfly-paradox"
+            ],
+            "link": "https://butterfly-paradox.vercel.app/"
+        },
+        {
+            "id": "timeline-7",
+            "date": "2026-05",
+            "title": "Built Cozync",
+            "description": "Launched a cozy, visual life-logging web app built with local-first data persistence.",
+            "category": "project",
+            "importance": "major",
+            "tags": [
+                "Productivity",
+                "Lifestyle"
+            ],
+            "relatedIds": [
+                "project-cozync"
+            ],
+            "link": "https://cozync.vercel.app/"
+        },
+        {
+            "id": "timeline-8",
+            "date": "2026-02",
+            "title": "Built Saral Niti with a team",
+            "description": "Developed a Government Schemes Discovery Platform for a university project. Ended up handling both backend and frontend deployment.",
+            "category": "project",
+            "importance": "major",
+            "tags": [
+                "Civic Tech",
+                "Team"
+            ],
+            "relatedIds": [
+                "project-saral-niti"
+            ],
+            "link": "https://saral-niti-backend.onrender.com/"
+        }
+    ]
+}

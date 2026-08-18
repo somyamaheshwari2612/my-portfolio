@@ -1,0 +1,26 @@
+{
+    "sectionMeta": {
+        "title": "Sparks",
+        "description": "Sparks, shower thoughts, and concepts I'm exploring."
+    },
+    "ideas": [
+        {
+            "id": "idea-1",
+            "title": "Chatrix",
+            "slug": "chatrix",
+            "status": "Exploring",
+            "description": "What if I could make something so that sharing my chats with my friends would be fun, easy and aesthetic. Not to forget chats with one AI to another AI. 👀",
+            "relatedIds": []
+        },
+        {
+            "id": "idea-2",
+            "title": "Praman",
+            "slug": "praman",
+            "status": "Exploring",
+            "description": "What if there was a platform to publically share and shame the inefficient working of government and its bodies? Like the things we usually ignore which goes unfixed for years! Like potholes, broken streetlights, open sewers, etc. Something that drives the change.",
+            "relatedIds": [
+                "project-praman"
+            ]
+        }
+    ]
+}

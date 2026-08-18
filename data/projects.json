@@ -1,0 +1,319 @@
+{
+    "sectionMeta": {
+        "title": "Creations",
+        "description": "Things I've built to solve problems, scratch itches, or just learn."
+    },
+    "projects": [
+
+        {
+            "id": "project-deluludose",
+            "slug": "deluludose",
+            "title": "DeluluDose ✨",
+            "tagline": "An emotionally intelligent, Gen Z-themed AI content generator.",
+            "status": "Completed",
+            "featured": true,
+            "homepagePriority": 70,
+            "startedOn": "2026-03",
+            "completedOn": "2026-03",
+            "category": [
+                "AI",
+                "Entertainment"
+            ],
+            "problem": "No real problem, just gen z vibe.",
+            "solution": "It's a vibe. Added roasts, so you could also take a jibe.",
+            "description": "A Gen Z-themed web application that serves up unhinged, clever, and emotionally intelligent content. Whether you need a sassy affirmation, a chaotic horoscope, or a reality-check roast, DeluluDose has you covered.",
+            "whyThisProject": "I vaguely had the idea of positive affirmations app when I started University, and I finally put it into action. It was my first ever AI project.",
+            "techStack": [
+                "React 19",
+                "Vite",
+                "Tailwind CSS v4",
+                "Framer Motion",
+                "Google Gemini 3.1 Flash Lite"
+            ],
+            "features": [
+                "Custom Affirmations based on mood",
+                "Unhinged Horoscopes",
+                "Roast or Toast feature"
+            ],
+            "challenges": [
+                "Windows file encoding broke JSX files silently. Case sensitivity between Windows and Linux Vercel servers caused deployment failures. Managing theme context across 8+ components without prop drilling was tricky. html2canvas doesn't support CSS gradient text. Keeping the shuffled affirmation deck truly non-repetitive across sessions took three different approaches before getting it right."
+            ],
+            "takeaways": [
+                "Always use vercel dev when serverless functions are involved. Context API is worth setting up early — retrofitting it into existing components is painful. Prompting an AI model well is its own skill. Small UX details like fixed-height buttons and AnimatePresence keys make the difference between feeling cheap and feeling premium. Debugging is faster when you understand why, not just what."
+            ],
+            "futureIdeas": [
+                "Voice mode using Web Speech API to dramatically read affirmations aloud with personality presets. Weekly mood report generated from emoji history. User-submitted affirmations with a voting system. PWA support so it installs like an app on mobile. Optional daily notification to come back for your dose."
+            ],
+            "gallery": [],
+            "links": {
+                "live": "https://delulu-dose.vercel.app/",
+                "github": "https://github.com/somyamaheshwari2612/DeluluDose"
+            },
+            "relatedIds": [
+                "timeline-4"
+            ],
+            "team": "solo"
+        },
+        {
+            "id": "project-somy-panchang",
+            "slug": "somy-panchang",
+            "title": "Somy Panchang",
+            "tagline": "A modern, high-precision Hindu Panchang web application.",
+            "status": "Completed",
+            "featured": true,
+            "homepagePriority": 90,
+            "startedOn": "2026-05",
+            "completedOn": "2026-05",
+            "category": [
+                "Utility",
+                "Culture"
+            ],
+            "problem": "Existing Panchang apps are either visually unappealing, inaccurate,ad-heavy or lack detailed information. I wanted to create a modern, user-friendly interface with precise calculations.",
+            "solution": "A modern, offline-first Panchang application with elegant Devanagari typography and accurate astronomical calculations.",
+            "description": "An offline-first application featuring elegant Devanagari typography and accurate astronomical calculations based on the Lahiri (Chitra Paksha) Ayanamsa.",
+            "whyThisProject": "Because I wanted to make something for my elders who use Panchang every day, it is not possible to carry the Calendar everywhere, so I decided to make it possible to be carried in your handheld device.",
+            "techStack": [
+                "Next.js 15",
+                "Tailwind CSS",
+                "Framer Motion",
+                "Lucide React",
+                "Node.js data generation pipeline"
+            ],
+            "features": [
+                "Offline-First Data Engine (2015-2045)",
+                "High-Precision Astronomy using Jean Meeus' algorithms",
+                "Dynamic Dual-Tithi Support",
+                "Adhik Maas & Anomalies detection",
+                "Festivals & Vrats registry"
+            ],
+            "challenges": [
+                "Calucalating and trying my best to get accurate results for Nakshatra, Tithi, Yoga, Karana, etc was a challenge.  "
+            ],
+            "takeaways": [
+                "If you set your mind on a goal, make sure to achieve it anyhow. Take a break, recharge, but be back."
+            ],
+            "futureIdeas": [
+                "A lot to add, but it's a surprise ;)"
+            ],
+            "gallery": [],
+            "links": {
+                "live": "https://somypanchang.vercel.app/",
+                "github": "https://github.com/somyamaheshwari2612/somy-panchang"
+            },
+            "relatedIds": [
+                "timeline-5"
+            ],
+            "team": "solo"
+        },
+        {
+            "id": "project-butterfly-paradox",
+            "slug": "butterfly-paradox",
+            "title": "Butterfly Paradox 🦋",
+            "tagline": "Cataloguing Impossible Histories powered by Generative AI.",
+            "status": "Completed",
+            "featured": false,
+            "homepagePriority": 60,
+            "startedOn": "2026-05",
+            "completedOn": "2026-05",
+            "category": [
+                "AI",
+                "Experiment"
+            ],
+            "problem": "Not a real problem, I saw somebody making cool stuff on LinkedIn, so I thought, why not?",
+            "solution": "An interactive alternate-history archive.",
+            "description": "An interactive alternate-history archive. It allows users to simulate how a single point of divergence (e.g., 'What if electricity was never discovered?') spirals into an entirely new timeline of human history.",
+            "whyThisProject": "Because why not?",
+            "techStack": [
+                "React",
+                "Vite",
+                "Framer Motion",
+                "Google Gemini 1.5 Flash",
+                "Groq LLaMA 3",
+                "Custom Web Audio API"
+            ],
+            "features": [
+                "Temporal Reconstruction (Alternate history generation)",
+                "Master Timeline interface",
+                "Era Diving (Interrogate historical figures)",
+                "Reality Rewriting",
+                "Infinite Extension & Collapse (Glitch effects)",
+                "Dossier Export"
+            ],
+            "challenges": [
+                "Getting coherent replies from the LLM is still a challenge."
+            ],
+            "takeaways": [
+                "Sometimes building things for fun is fun too."
+            ],
+            "futureIdeas": [
+                "A lot to add for the future, like memory of the timelines and better UI for instance."
+            ],
+            "gallery": [],
+            "links": {
+                "live": "https://butterfly-paradox.vercel.app/",
+                "github": "https://github.com/somyamaheshwari2612/butterfly-paradox"
+            },
+            "relatedIds": [
+                "timeline-6"
+            ],
+            "team": "solo"
+        },
+        {
+            "id": "project-cozync",
+            "slug": "cozync",
+            "title": "Cozync ✦",
+            "tagline": "A cozy, visual life-logging web app for remembering your days.",
+            "status": "Completed",
+            "featured": false,
+            "homepagePriority": 75,
+            "startedOn": "2026-05",
+            "completedOn": "2026-05",
+            "category": [
+                "Productivity",
+                "Lifestyle"
+            ],
+            "problem": "Journaling often feels like a productivity chore.",
+            "solution": "Built a visual life-logging app to track days gently, without pressure or judgment.",
+            "description": "Instead of treating journaling like a productivity chore, Cozync turns daily moods, tiny wins, notes, and memories into a calm scrapbook you can revisit over time.",
+            "whyThisProject": "Because I needed something which could let me log my day without asking me for signing in.",
+            "techStack": [
+                "Next.js 16",
+                "React 19",
+                "TypeScript",
+                "Tailwind CSS",
+                "Framer Motion",
+                "Zustand",
+                "Dexie (IndexedDB)"
+            ],
+            "features": [
+                "Daily entry logging with mood and note support",
+                "Calendar view for browsing past days",
+                "Sticker collection system",
+                "Streak tracking",
+                "Local-first data persistence"
+            ],
+            "challenges": [
+                "Building a fully local-first app with IndexedDB that could later migrate to cloud without rewrites. Tailwind v4 with Next.js 15 App Router kept purging layout classes in production, forcing us to rewrite all layout as inline styles mid-build. The timezone bug was the sneakiest — toISOString() always returns UTC, so for IST users the wrong date was highlighted every evening after 5:30 PM. Getting OpenMoji SVGs to render as actual sticker-sized images instead of tiny inline emoji took several iterations. The sidebar kept getting clipped, Sunday kept disappearing, and the fixed positioning caused hydration mismatches between server and client renders. Integrating DeluluDose required adding a serverless API to a Vite React app with type:module in package.json, which caused CommonJS vs ES module conflicts that took several attempts to resolve."
+            ],
+            "takeaways": [
+                "Inline styles are more reliable than Tailwind for production Next.js apps when you need layout to be guaranteed. Always use local timezone date functions instead of toISOString — build that utility on day one. Local-first architecture with Dexie is genuinely easy to work with and schema versioning makes future cloud migration clean. The emotional framing of a product matters as much as the features — every copy decision in Cozync from the streak tooltip to the future date placeholder was intentional and people noticed. Free testers are invaluable and will find things you never thought of. Building two connected apps by the same creator creates a natural ecosystem that feels bigger than either app alone."
+            ],
+            "futureIdeas": [
+                "Supabase cloud sync with optional free account so entries travel across devices. AI monthly recap that reads your entries and writes a short poetic summary of your month. Mood pattern analysis that gently surfaces things like your best day of the week or your most common emotion without being clinical. A monthly memory movie — an auto-generated visual slideshow of your logged days set to a soft ambient track. Spotify integration that logs what you were listening to on a given day. GitHub integration that pulls your commits as automatic wins. Social sharing that exports a month view as a beautiful shareable image. Smart sticker suggestions based on the words in your entry. A full Stickers page showing your collection and unlock progress. A Stats page with charts showing mood trends over months. A Settings page for themes, notification preferences, and data export."
+            ],
+            "gallery": [],
+            "links": {
+                "live": "https://cozync.vercel.app/",
+                "github": "https://github.com/somyamaheshwari2612/cozync"
+            },
+            "relatedIds": [
+                "timeline-7"
+            ],
+            "team": "solo"
+        },
+        {
+            "id": "project-ohmypy",
+            "slug": "ohmypy",
+            "title": "OhMyPy ✨",
+            "tagline": "An emotionally intelligent Python coding playground.",
+            "status": "Completed",
+            "featured": true,
+            "homepagePriority": 90,
+            "startedOn": "2026-05",
+            "completedOn": "2026-05",
+            "category": [
+                "Education",
+                "Python"
+            ],
+            "problem": "It was getting hard for me to teach my sister Python because basics looked like child's play to me.",
+            "solution": "Built an interactive, browser-based Python learning environment designed to make coding fun, engaging, and personal.",
+            "description": "OhMyPy features an in-browser Python runtime and an AI companion named Pyaara to help you learn, debug, and write Python code.",
+            "whyThisProject": "I wanted to build something for beginners like my sister who were new to the world of coding.",
+            "techStack": [
+                "Next.js",
+                "React",
+                "TailwindCSS",
+                "Pyodide",
+                "Monaco Editor",
+                "Google Generative AI"
+            ],
+            "features": [
+                "In-Browser Python Execution via Pyodide",
+                "Pyaara AI Buddy with different personas (Teacher, Roast, Anime Protagonist)",
+                "Quests & XP tracking",
+                "Moments & Achievements",
+                "Interactive Playground"
+            ],
+            "challenges": [
+                "The most frustrating thing was to prevent the AI from becoming oversmart and scaring off beginners."
+            ],
+            "takeaways": [
+                "I learnt it the hard way that it takes a lot of effort to go back to ground zero and think like a beginner once you get a bit advanced in something. 😭"
+            ],
+            "futureIdeas": [
+                "Line by line code explainer, more interactive quests and Code corrector with explanation, not just textual, visual also."
+            ],
+            "gallery": [],
+            "links": {
+                "live": "https://ohmypy.vercel.app/",
+                "github": ""
+            },
+            "relatedIds": [
+                "timeline-2"
+            ],
+            "team": "solo"
+        },
+        {
+            "id": "project-saral-niti",
+            "slug": "saral-niti",
+            "title": "Saral Niti 🇮🇳",
+            "tagline": "Government Schemes Discovery Platform.",
+            "status": "Completed",
+            "featured": false,
+            "homepagePriority": 40,
+            "startedOn": "2026-02",
+            "completedOn": "2026-02",
+            "category": [
+                "Civic Tech",
+                "AI"
+            ],
+            "problem": "India has 3,000+ central and state government welfare schemes — yet a large share of eligible citizens never discover them because existing portals are complex and hard to navigate.",
+            "solution": "A simple, searchable platform offering a clean scheme browser, category-based filtering, and a conversational chatbot for guided discovery.",
+            "description": "Built by a team of 4 at GLA University. Includes an AI-powered tool to flag fake scheme URLs and documents.",
+            "whyThisProject": "Our uni gave us the task to make a tiny project in a team of 4.",
+            "techStack": [
+                "Python",
+                "Flask",
+                "MongoDB",
+                "Bootstrap",
+                "Groq LLaMA 3.3 70B"
+            ],
+            "features": [
+                "Real-time keyword search and 10-category filtering",
+                "Scheme Details in modal view",
+                "Rule-based conversational chatbot",
+                "AI-powered Fraud Detector (flags fake URLs and documents)"
+            ],
+            "challenges": [
+                "The frontend person was not available so I actually ended up hosting both backend and frontend on render, and the link remained saral-niti-backend!"
+            ],
+            "takeaways": [
+                "Got to know how messy group projects can be, but at the same time you know who is gonna be on your team for the next hackathon."
+            ],
+            "futureIdeas": [
+                "Expand database from 50 to 700+ schemes",
+                "Live API integration (Data.gov.in)",
+                "Multilingual support"
+            ],
+            "gallery": [],
+            "links": {
+                "live": "https://saral-niti-backend.onrender.com/",
+                "github": ""
+            },
+            "relatedIds": [
+                "timeline-8"
+            ],
+            "team": "Team of 4 (My role: Deployment & Integration)"
+        }
+    ]
+}

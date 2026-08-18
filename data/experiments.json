@@ -1,0 +1,31 @@
+{
+  "sectionMeta": {
+    "title": "Side Quests",
+    "description": "Weekend hacks, prototypes, and UI experiments."
+  },
+  "experiments": [
+    {
+      "id": "exp-1",
+      "title": "Chatrix",
+      "description": "Thought of sharing my gossip with one AI to another, and hence brainstormed Chatrix.",
+      "techStack": ["React", "TypeScript", "Vite"],
+      "relatedIds": []
+    },
+    {
+      "id": "exp-anvay",
+      "title": "Anvay (अन्वय)",
+      "description": "Multi-agent AI that actually understands Hindi intent. Acts as an adaptive AI Coach that explains mistakes and learns from community feedback.",
+      "techStack": [
+        "React (Vite)",
+        "TypeScript",
+        "Python",
+        "FastAPI",
+        "SQLite",
+        "Google Gemini"
+      ],
+      "relatedIds": [
+        "timeline-1"
+      ]
+    }
+  ]
+}

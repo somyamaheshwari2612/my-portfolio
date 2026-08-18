@@ -1,0 +1,36 @@
+{
+    "sectionMeta": {
+        "title": "Let's Connect",
+        "description": "Where to find me on the internet."
+    },
+    "socials": [
+        {
+            "id": "social-github",
+            "platform": "GitHub",
+            "url": "https://github.com/somyamaheshwari2612",
+            "handle": "@somyamaheshwari2612",
+            "icon": "github"
+        },
+        {
+            "id": "social-linkedin",
+            "platform": "LinkedIn",
+            "url": "https://www.linkedin.com/in/somyamaheshwari2612/",
+            "handle": "Somya Maheshwari",
+            "icon": "linkedin"
+        },
+        {
+            "id": "social-email",
+            "platform": "Email",
+            "url": "mailto:somyamaheshwari2006@gmail.com",
+            "handle": "somyamaheshwari2006@gmail.com",
+            "icon": "mail"
+        },
+        {
+            "id": "social-discord",
+            "platform": "Discord",
+            "url": "https://discord.com/",
+            "handle": "bugsizedchaos26",
+            "icon": "discord"
+        }
+    ]
+}

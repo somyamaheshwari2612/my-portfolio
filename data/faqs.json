@@ -1,0 +1,106 @@
+{
+    "sectionMeta": {
+        "title": "Curious?",
+        "description": "Here are some questions I'd probably ask if I landed on someone else's portfolio."
+    },
+    "faqs": [
+        {
+            "id": "faq-looking-for-opportunities",
+            "question": "Are you looking for internships?",
+            "answer": "Yes! I'm currently looking for Winter 2026 internship opportunities where I can contribute, learn from experienced engineers, and continue building AI-powered products.",
+            "category": "career",
+            "featured": true,
+            "tags": [
+                "internship",
+                "career"
+            ]
+        },
+        {
+            "id": "faq-favorite-project",
+            "question": "Which project are you most proud of?",
+            "answer": "Right now, it's Somy Panchang. It brought me so close to my culture, the intricacies I might have never known if I had not made it, I'm proud of everything it taught me while building it.",
+            "category": "projects",
+            "featured": true,
+            "tags": [
+                "somypanchang",
+                "projects"
+            ]
+        },
+        {
+            "id": "faq-why-cs-and-ai",
+            "question": "Why Computer Science and AI?",
+            "answer": "I’m naturally curious, love solving puzzles, and enjoy building things. All this just to satiate my curiosity.",
+            "category": "interests",
+            "featured": false,
+            "tags": [
+                "interests",
+                "cs",
+                "ai"
+            ]
+        },
+        {
+            "id": "faq-tech-stack",
+            "question": "What's your go-to tech stack?",
+            "answer": "I primarily work with Python for backend and AI development, and JavaScript/TypeScript for web applications. I enjoy using modern tools like React, Node.js, FastAPI, and AI APIs.",
+            "category": "tech",
+            "featured": false,
+            "tags": [
+                "tech",
+                "stack"
+            ]
+        },
+        {
+            "id": "faq-why-build",
+            "question": "Why do you build so many different kinds of projects?",
+            "answer": "Most of my projects begin with a 'What if?' or 'Why doesn't this exist?' question rather than a technology. I enjoy exploring problems that make me curious, even if that means learning completely new tools along the way.",
+            "category": "mindset",
+            "featured": true,
+            "tags": [
+                "curiosity",
+                "building"
+            ]
+        },
+        {
+            "id": "faq-solo-team",
+            "question": "Do you prefer working solo or in a team?",
+            "answer": "Both. I enjoy building solo because it lets me explore ideas quickly, but I also enjoy collaborative environments where different perspectives make the final product better.",
+            "category": "career",
+            "featured": false,
+            "tags": [
+                "teamwork"
+            ]
+        },
+        {
+            "id": "faq-learning-now",
+            "question": "What are you learning these days?",
+            "answer": "Right now I'm strengthening my Machine Learning fundamentals while continuing to explore multi-agent AI systems, software architecture, and product design. I prefer learning by building rather than only watching courses.",
+            "category": "learning",
+            "featured": true,
+            "tags": [
+                "learning",
+                "machine-learning"
+            ]
+        },
+        {
+            "id": "faq-contact",
+            "question": "What's the best way to reach you?",
+            "answer": "LinkedIn and email are usually the fastest. If you've explored something on this site that sparked an idea, I'd genuinely love to hear about it.",
+            "category": "contact",
+            "featured": true,
+            "tags": [
+                "contact"
+            ]
+        },
+        {
+            "id": "faq-this-site",
+            "question": "Why does this portfolio feel different?",
+            "answer": "Because I wanted it to be more than a list of projects. Everything here is connected—from ideas and experiments to lessons learned—so the site reflects not only what I've built, but how I think.",
+            "category": "portfolio",
+            "featured": true,
+            "tags": [
+                "portfolio",
+                "about"
+            ]
+        }
+    ]
+}

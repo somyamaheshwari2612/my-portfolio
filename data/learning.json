@@ -1,0 +1,64 @@
+{
+  "sectionMeta": {
+    "title": "Learning Log",
+    "description": "What I'm studying right now."
+  },
+  "categories": [
+    {
+      "id": "learn-cat-ai",
+      "name": "Artificial Intelligence",
+      "topics": [
+        {
+          "id": "learn-ml",
+          "title": "Machine Learning Fundamentals",
+          "status": "Exploring",
+          "why": "To build a stronger foundation before diving deeper into modern AI and ML systems.",
+          "takeaways": "Develop an intuition for how machine learning models learn and make decisions."
+        },
+        {
+          "id": "learn-multi-agent",
+          "title": "Multi-Agent Systems",
+          "status": "Exploring",
+          "why": "Because of Anvay. I wanted to understand how different AI agents could collaborate to solve complex reasoning tasks.",
+          "takeaways": ""
+        }
+      ]
+    },
+    {
+      "id": "learn-cat-swe",
+      "name": "Software Engineering",
+      "topics": [
+        {
+          "id": "learn-arch",
+          "title": "Software Architecture",
+          "status": "Exploring",
+          "why": "To build scalable apps. Specifically focusing on JSON-first design, modular systems, and data modeling.",
+          "takeaways": ""
+        }
+      ]
+    },
+    {
+      "id": "learn-cat-product",
+      "name": "Product Design",
+      "topics": [
+        {
+          "id": "learn-portfolio-design",
+          "title": "Portfolio & UX Design",
+          "status": "Exploring",
+          "why": "Because of this portfolio! It took me so much time to decide which piece to fit where, making me realize design is a deliberate process.",
+          "takeaways": ""
+        }
+      ]
+    },
+    {
+      "id": "learn-cat-cs",
+      "name": "Computer Science",
+      "topics": []
+    },
+    {
+      "id": "learn-cat-personal",
+      "name": "Personal Development",
+      "topics": []
+    }
+  ]
+}

@@ -1,0 +1,261 @@
+{
+    "sectionMeta": {
+        "title": "SkillKit",
+        "description": "Languages, tools, and paradigms I use to turn ideas into products."
+    },
+    "categories": [
+        {
+            "id": "cat-languages",
+            "name": "Languages",
+            "skills": [
+                {
+                    "id": "skill-python",
+                    "name": "Python",
+                    "level": "advanced",
+                    "relatedIds": [
+                        "project-anvay",
+                        "project-saral-niti",
+                        "project-butterfly-paradox"
+                    ]
+                },
+                {
+                    "id": "skill-typescript",
+                    "name": "TypeScript",
+                    "level": "intermediate",
+                    "relatedIds": [
+                        "project-anvay",
+                        "project-cozync"
+                    ]
+                },
+                {
+                    "id": "skill-java",
+                    "name": "Java",
+                    "level": "intermediate",
+                    "relatedIds": []
+                },
+                {
+                    "id": "skill-javascript",
+                    "name": "JavaScript",
+                    "level": "intermediate",
+                    "relatedIds": [
+                        "project-anvay",
+                        "project-cozync"
+                    ]
+                },
+                {
+                    "id": "skill-html",
+                    "name": "HTML",
+                    "level": "advanced",
+                    "relatedIds": [
+                        "project-cozync",
+                        "project-deluludose"
+                    ]
+                },
+                {
+                    "id": "skill-css",
+                    "name": "CSS",
+                    "level": "advanced",
+                    "relatedIds": [
+                        "project-cozync",
+                        "project-deluludose"
+                    ]
+                }
+            ]
+        },
+        {
+            "id": "cat-ai",
+            "name": "Artificial Intelligence",
+            "skills": [
+                {
+                    "id": "skill-google-gemini",
+                    "name": "Google Gemini",
+                    "level": "advanced",
+                    "relatedIds": [
+                        "project-anvay",
+                        "project-deluludose",
+                        "project-butterfly-paradox"
+                    ]
+                },
+                {
+                    "id": "skill-prompt-engineering",
+                    "name": "Prompt Engineering",
+                    "level": "advanced",
+                    "relatedIds": [
+                        "project-anvay",
+                        "project-deluludose",
+                        "project-butterfly-paradox",
+                        "project-saral-niti"
+                    ]
+                },
+                {
+                    "id": "skill-multi-agent-systems",
+                    "name": "Multi-Agent Systems",
+                    "level": "intermediate",
+                    "relatedIds": [
+                        "project-anvay"
+                    ]
+                },
+                {
+                    "id": "skill-llm-app-development",
+                    "name": "LLM Application Development",
+                    "level": "intermediate",
+                    "relatedIds": [
+                        "project-anvay",
+                        "project-deluludose",
+                        "project-butterfly-paradox"
+                    ]
+                }
+            ]
+        },
+        {
+            "id": "cat-web",
+            "name": "Web Development",
+            "skills": [
+                {
+                    "id": "skill-nextjs",
+                    "name": "Next.js",
+                    "level": "intermediate",
+                    "relatedIds": [
+                        "project-anvay",
+                        "project-cozync"
+                    ]
+                },
+                {
+                    "id": "skill-react",
+                    "name": "React",
+                    "level": "intermediate",
+                    "relatedIds": [
+                        "project-anvay",
+                        "project-cozync"
+                    ]
+                },
+                {
+                    "id": "skill-tailwind-css",
+                    "name": "Tailwind CSS",
+                    "level": "intermediate",
+                    "relatedIds": [
+                        "project-anvay",
+                        "project-cozync"
+                    ]
+                }
+            ]
+        },
+        {
+            "id": "cat-backend",
+            "name": "Backend & APIs",
+            "skills": [
+                {
+                    "id": "skill-rest-apis",
+                    "name": "REST APIs",
+                    "level": "intermediate",
+                    "relatedIds": [
+                        "project-anvay",
+                        "project-cozync"
+                    ]
+                },
+                {
+                    "id": "skill-supabase",
+                    "name": "Supabase",
+                    "level": "intermediate",
+                    "relatedIds": []
+                }
+            ]
+        },
+        {
+            "id": "cat-tools",
+            "name": "Tools",
+            "skills": [
+                {
+                    "id": "skill-git",
+                    "name": "Git",
+                    "level": "intermediate",
+                    "relatedIds": [
+                        "project-anvay",
+                        "project-cozync",
+                        "project-saral-niti"
+                    ]
+                },
+                {
+                    "id": "skill-github",
+                    "name": "GitHub",
+                    "level": "intermediate",
+                    "relatedIds": [
+                        "project-anvay",
+                        "project-cozync",
+                        "project-saral-niti"
+                    ]
+                },
+                {
+                    "id": "skill-vs-code",
+                    "name": "VS Code",
+                    "level": "advanced",
+                    "relatedIds": [
+                        "project-anvay",
+                        "project-cozync",
+                        "project-deluludose",
+                        "project-butterfly-paradox",
+                        "project-saral-niti"
+                    ]
+                },
+                {
+                    "id": "skill-figma",
+                    "name": "Figma",
+                    "level": "beginner",
+                    "relatedIds": [
+                        "project-anvay",
+                        "project-cozync"
+                    ]
+                }
+            ]
+        },
+        {
+            "id": "cat-concepts",
+            "name": "Concepts",
+            "skills": [
+                {
+                    "id": "skill-product-thinking",
+                    "name": "Product Thinking",
+                    "level": "advanced",
+                    "relatedIds": [
+                        "project-anvay",
+                        "project-cozync",
+                        "project-deluludose",
+                        "project-butterfly-paradox",
+                        "project-saral-niti"
+                    ]
+                },
+                {
+                    "id": "skill-rapid-prototyping",
+                    "name": "Rapid Prototyping",
+                    "level": "advanced",
+                    "relatedIds": [
+                        "project-anvay",
+                        "project-cozync",
+                        "project-deluludose"
+                    ]
+                },
+                {
+                    "id": "skill-ui-ux-design",
+                    "name": "UI/UX Design",
+                    "level": "intermediate",
+                    "relatedIds": [
+                        "project-anvay",
+                        "project-cozync"
+                    ]
+                },
+                {
+                    "id": "skill-problem-solving",
+                    "name": "Problem Solving",
+                    "level": "advanced",
+                    "relatedIds": [
+                        "project-anvay",
+                        "project-cozync",
+                        "project-deluludose",
+                        "project-butterfly-paradox",
+                        "project-saral-niti"
+                    ]
+                }
+            ]
+        }
+    ]
+}

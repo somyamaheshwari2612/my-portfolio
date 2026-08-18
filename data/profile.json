@@ -1,0 +1,31 @@
+{
+    "id": "somya-core-profile",
+    "siteName": "tbd",
+    "name": "Somya Maheshwari",
+    "avatarUrl": "/assets/images/somya.png",
+    "tagline": "If you can't find it, make it ✦",
+    "shortTagline": "Computer Science student building AI-powered products from curiosity.",
+    "bio": "I enjoy chasing ideas that refuse to leave me alone. Most of them begin as simple questions, grow into experiments, and occasionally become products that people use. I'm currently studying Computer Science, exploring AI, and documenting the journey one project at a time.",
+    "currentFocus": {
+        "building": "My own portfolio",
+        "learning": "Machine Learning",
+        "lookingFor": "Winter 2026 internships",
+        "currentlyReading": "Designing Data-Intensive Applications",
+        "currentlyWondering": "How can I make my own Jarvis? I wonder if Iron man could see the future?"
+    },
+    "resumeLink": "/assets/resume.pdf",
+    "availability": "Open to internships and collaborations",
+    "location": "India",
+    "education": {
+        "degree": "B.Tech. (Hons.) CSE - AI & Analytics",
+        "status": "Student"
+    },
+    "heroCTA": {
+        "primary": "Explore My Work",
+        "secondary": "Download Resume"
+    },
+    "sectionMeta": {
+        "title": "Entry Point",
+        "description": "Who I am, what I'm building, and why I build."
+    }
+}
