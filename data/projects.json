@@ -386,45 +386,49 @@
             "slug": "saral-niti",
             "title": "Saral Niti 🇮🇳",
             "tagline": "Government Schemes Discovery Platform.",
-            "status": "In Repair (Offline)",
-            "featured": false,
-            "homepagePriority": 40,
+            "status": "Live",
+            "featured": true,
+            "homepagePriority": 88,
             "startedOn": "2026-02",
-            "completedOn": "2026-11",
+            "completedOn": "2026-12",
             "category": [
                 "Civic Tech",
-                "AI"
+                "AI",
+                "Full-Stack"
             ],
             "problem": "India has thousands of central and state government welfare schemes — yet a large share of eligible citizens never discover them because existing portals are complex and hard to navigate.",
-            "solution": "A fast, searchable platform offering sub-millisecond SQLite FTS5 scheme search, multi-dimensional filters, a voice-first Hindi/English RAG chatbot, and a Gemini scam detector.",
-            "description": "Built by a team of 4 at GLA University covering 4,847+ deduplicated welfare schemes. Currently offline while being repaired for redeployment.",
+            "solution": "A fast, searchable platform offering sub-millisecond SQLite FTS5 scheme search, multi-dimensional filters, a voice-first Hindi/English RAG chatbot, and a Gemini scam detector — deployed all-in-one on Vercel with Upstash Redis rate limiting.",
+            "description": "Built by a team of 4 at GLA University covering 4,847 deduplicated welfare schemes. Deployed live on Vercel (Python serverless + static frontend) with Upstash Redis global rate limiting, automatic Gemini model fallback, and 49 passing unit tests.",
             "whyThisProject": "Our uni gave us the task to make a tiny project in a team of 4, and it grew into a much larger civic-tech platform.",
             "techStack": [
                 "Python",
                 "Flask",
                 "SQLite (FTS5)",
+                "Upstash Redis",
                 "Gemini API",
                 "Whisper STT",
+                "Vercel",
                 "GitHub Actions"
             ],
             "features": [
-                "4,847+ deduplicated central and state schemes with SQLite FTS5 full-text search",
-                "Multi-dimensional eligibility filters and rules-first eligibility calculator",
-                "Voice-first Hindi/English RAG chatbot with 3-tier cascading STT",
-                "AI-powered scam & fake scheme URL/PDF detector"
+                "4,847 deduplicated central and state schemes with SQLite FTS5 full-text search",
+                "All-in-one Vercel Python serverless deployment with auto-seeded /tmp SQLite FTS5",
+                "Global Upstash Redis rate limiting (13/500 Gemini w/ 3.1 fallback; individual 9/100 Whisper buckets)",
+                "Voice-first Hindi/English RAG chatbot, eligibility calculator, and Gemini scam/PDF detector",
+                "49 passing unit tests with GitHub Actions CI"
             ],
             "challenges": [
-                "The frontend person was not available so I actually ended up hosting both backend and frontend on render, and the link remained saral-niti-backend!"
+                "Moving from Render's ~50s cold starts to Vercel serverless required handling read-only filesystems, auto-seeding SQLite into /tmp, and distributed rate limiting via Upstash Redis."
             ],
             "takeaways": [
-                "Got to know how messy group projects can be, but at the same time you know who is gonna be on your team for the next hackathon."
+                "Designing graceful fail-closed fallbacks and distributed rate limits turns a student project into something that actually survives real traffic."
             ],
             "futureIdeas": [
-                "Fix deployment and bring live demo back online."
+                "Keep refining accuracy, UX, and voice quality."
             ],
             "gallery": [],
             "links": {
-                "live": "",
+                "live": "https://saralniti.vercel.app/",
                 "github": "https://github.com/somyamaheshwari2612/Saral-Niti"
             },
             "relatedIds": [
