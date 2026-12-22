@@ -4,6 +4,122 @@
         "description": "Things I've built to solve problems, scratch itches, or just learn."
     },
     "projects": [
+        {
+            "id": "project-medhya",
+            "slug": "medhya",
+            "title": "Medhya",
+            "tagline": "Safety-first bilingual (English & Hinglish) reproductive health RAG and NLP research system.",
+            "status": "Paper Submitted (MPCON 2027)",
+            "featured": true,
+            "homepagePriority": 100,
+            "startedOn": "2026-08",
+            "completedOn": "2026-12",
+            "category": [
+                "AI",
+                "NLP",
+                "Research",
+                "Healthcare"
+            ],
+            "problem": "Users in India describe reproductive health symptoms in Romanized Hinglish and euphemisms, while verified medical guidelines (WHO, MoHFW, MedlinePlus) use formal clinical terminology — and synthetic benchmarks can mask poor real-world generalization.",
+            "solution": "Built a grounded RAG pipeline with deterministic red-flag safety routing, paired with a leakage-free seed-grouped benchmark evaluating fine-tuned MuRIL, TF-IDF, and zero-shot LLMs on real human queries.",
+            "description": "An empathetic, bilingual (English & Hinglish) Retrieval-Augmented Generation assistant and NLP benchmark for Sexual and Reproductive Health. Grounded in 208 page-cited clinical chunks from 12 verified PDFs, protected by 20+ deterministic red-flag regex guardrails, and submitted as an IEEE-format conference paper to MPCON 2027.",
+            "whyThisProject": "To study how well code-mixed Hinglish intent classifiers actually generalize beyond leaky synthetic benchmarks while keeping medical answers strictly grounded in verified guidelines.",
+            "techStack": [
+                "Python",
+                "FastAPI",
+                "ChromaDB",
+                "MuRIL",
+                "Sentence-Transformers",
+                "scikit-learn",
+                "Gemini API",
+                "RAGAS",
+                "Pytest"
+            ],
+            "features": [
+                "208 page-cited clinical chunks in ChromaDB from 12 WHO, MoHFW, and MedlinePlus PDFs",
+                "20+ deterministic bilingual red-flag regex guardrails bypassing the LLM on emergencies",
+                "Leakage-free seed-grouped evaluation protocol (290 seeds, ~20.8k paraphrases)",
+                "3-fold cross-fitting lifting real-query topic accuracy from 53.5% to 82.6% (McNemar p < 0.0001)",
+                "Zero-shot LLM benchmark (gemini-3.5-flash-lite: 94.2% topic / 83.7% subtopic on n=86 real queries)",
+                "RAGAS evaluation & FastAPI backend (MPCON 2027 submission, under review)"
+            ],
+            "challenges": [
+                "Eliminating train/test paraphrase leakage revealed that fine-tuned MuRIL subtopic accuracy collapses from 98.0% on seen seeds to 50.3% on unseen synthetic seeds and 34.1% on real human queries.",
+                "Short, euphemistic Hinglish menstrual health queries drove the largest failure cluster without real-style paraphrase coverage."
+            ],
+            "takeaways": [
+                "Always split synthetic benchmarks by seed, never by paraphrase, or headline accuracy will lie to you.",
+                "For high-stakes health queries, deterministic safety routing and verified-source grounding matter more than fluent phrasing."
+            ],
+            "futureIdeas": [
+                "Lightweight web chat frontend wired to the FastAPI backend.",
+                "Expanded real-query human evaluation benchmark."
+            ],
+            "gallery": [],
+            "links": {
+                "live": "",
+                "github": "https://github.com/somyamaheshwari2612/Medhya"
+            },
+            "relatedIds": [
+                "timeline-medhya"
+            ],
+            "team": "Team of 3 (Lead: Main Repo, ML & Experiments)"
+        },
+        {
+            "id": "project-spectre-paradox",
+            "slug": "spectre-paradox",
+            "title": "Spectre Paradox",
+            "tagline": "Independent Digital Solutions Studio & live storefront with four product divisions.",
+            "status": "Live",
+            "featured": true,
+            "homepagePriority": 95,
+            "startedOn": "2026-10",
+            "completedOn": "2026-12",
+            "category": [
+                "Full-Stack",
+                "Product",
+                "AI"
+            ],
+            "problem": "Needed a single production home to publish free and paid printables, showcase digital tools and SaaS betas, and handle custom client commissions without relying on scattered third-party pages.",
+            "solution": "Built a full-stack Next.js 14 storefront and private Admin Studio backed by Supabase PostgreSQL (RLS), automated SEO/AI discovery endpoints, and rate-limited Gemini tooling.",
+            "description": "A live 4-division digital studio storefront (Printables, Digital Tools, SaaS Products, Custom Solutions) with 18 published printables (15 free, 3 paid), 3 digital tools, 1 beta SaaS, and 59 free PDF downloads. Source repository is kept private intentionally so visitors explore the live storefront.",
+            "whyThisProject": "To ship a real, maintainable product platform end to end — from database security and admin workflows to SEO and distribution.",
+            "techStack": [
+                "Next.js 14",
+                "TypeScript",
+                "Tailwind CSS",
+                "Supabase",
+                "PostgreSQL (RLS)",
+                "Gemini API",
+                "GitHub Actions"
+            ],
+            "features": [
+                "4 studio divisions with 18 published printables (15 free, 3 paid), 3 tools, and 1 beta SaaS",
+                "59 free PDF downloads with 1-click access and Topmate checkout for paid editions",
+                "Full Admin Studio with CRUD, uploads, promo codes, and privacy-first anonymous analytics",
+                "Gemini SEO/title/alt-text generator with inline cover-image reading & 10 RPM / 450 RPD rate limiter",
+                "Live /llms.txt, /llms-full.txt, dynamic /sitemap.xml, Bing IndexNow, and rotating Pinterest RSS feed"
+            ],
+            "challenges": [
+                "Keeping public catalog routes fast and crawlable while locking down admin mutations with Supabase Row Level Security.",
+                "Preventing unverified AI-generated copy from going live by enforcing a human verification step and title deduplication filter."
+            ],
+            "takeaways": [
+                "Real users and real operations quickly reveal which admin and SEO details matter far more than flashy animations."
+            ],
+            "futureIdeas": [
+                "Expand paid printable catalog and automate Pinterest posting upon Standard API approval."
+            ],
+            "gallery": [],
+            "links": {
+                "live": "https://spectre-paradox.vercel.app/",
+                "github": ""
+            },
+            "relatedIds": [
+                "timeline-spectre-paradox"
+            ],
+            "team": "solo"
+        },
 
         {
             "id": "project-deluludose",
@@ -11,7 +127,7 @@
             "title": "DeluluDose ✨",
             "tagline": "An emotionally intelligent, Gen Z-themed AI content generator.",
             "status": "Completed",
-            "featured": true,
+            "featured": false,
             "homepagePriority": 70,
             "startedOn": "2026-03",
             "completedOn": "2026-03",
@@ -61,7 +177,7 @@
             "tagline": "A modern, high-precision Hindu Panchang web application.",
             "status": "Completed",
             "featured": true,
-            "homepagePriority": 90,
+            "homepagePriority": 85,
             "startedOn": "2026-05",
             "completedOn": "2026-05",
             "category": [
@@ -87,7 +203,7 @@
                 "Festivals & Vrats registry"
             ],
             "challenges": [
-                "Calucalating and trying my best to get accurate results for Nakshatra, Tithi, Yoga, Karana, etc was a challenge.  "
+                "Calculating and trying my best to get accurate results for Nakshatra, Tithi, Yoga, Karana, etc was a challenge."
             ],
             "takeaways": [
                 "If you set your mind on a goal, make sure to achieve it anyhow. Take a break, recharge, but be back."
@@ -218,7 +334,7 @@
             "tagline": "An emotionally intelligent Python coding playground.",
             "status": "Completed",
             "featured": true,
-            "homepagePriority": 90,
+            "homepagePriority": 85,
             "startedOn": "2026-05",
             "completedOn": "2026-05",
             "category": [
@@ -233,16 +349,18 @@
                 "Next.js",
                 "React",
                 "TailwindCSS",
-                "Pyodide",
+                "Pyodide (WebAssembly)",
+                "Web Workers",
+                "SharedArrayBuffer",
                 "Monaco Editor",
-                "Google Generative AI"
+                "Google Gemini API"
             ],
             "features": [
-                "In-Browser Python Execution via Pyodide",
-                "Pyaara AI Buddy with different personas (Teacher, Roast, Anime Protagonist)",
-                "Quests & XP tracking",
-                "Moments & Achievements",
-                "Interactive Playground"
+                "In-browser Python execution via Pyodide (WebAssembly) in an isolated Web Worker",
+                "Synchronous blocking input() using SharedArrayBuffer with a 4-second infinite-loop guard",
+                "Dual No-AI (Pure Python) / Pyaara AI mode with 6 personas for contextual hints",
+                "Multi-file workspace with cross-file imports, localStorage auto-save, and URL sharing",
+                "30 interactive coding quests and 28 unlockable achievements"
             ],
             "challenges": [
                 "The most frustrating thing was to prevent the AI from becoming oversmart and scaring off beginners."
@@ -256,7 +374,7 @@
             "gallery": [],
             "links": {
                 "live": "https://ohmypy.vercel.app/",
-                "github": ""
+                "github": "https://github.com/somyamaheshwari2612/ohmypy"
             },
             "relatedIds": [
                 "timeline-2"
@@ -268,31 +386,32 @@
             "slug": "saral-niti",
             "title": "Saral Niti 🇮🇳",
             "tagline": "Government Schemes Discovery Platform.",
-            "status": "Completed",
+            "status": "In Repair (Offline)",
             "featured": false,
             "homepagePriority": 40,
             "startedOn": "2026-02",
-            "completedOn": "2026-02",
+            "completedOn": "2026-11",
             "category": [
                 "Civic Tech",
                 "AI"
             ],
-            "problem": "India has 3,000+ central and state government welfare schemes — yet a large share of eligible citizens never discover them because existing portals are complex and hard to navigate.",
-            "solution": "A simple, searchable platform offering a clean scheme browser, category-based filtering, and a conversational chatbot for guided discovery.",
-            "description": "Built by a team of 4 at GLA University. Includes an AI-powered tool to flag fake scheme URLs and documents.",
-            "whyThisProject": "Our uni gave us the task to make a tiny project in a team of 4.",
+            "problem": "India has thousands of central and state government welfare schemes — yet a large share of eligible citizens never discover them because existing portals are complex and hard to navigate.",
+            "solution": "A fast, searchable platform offering sub-millisecond SQLite FTS5 scheme search, multi-dimensional filters, a voice-first Hindi/English RAG chatbot, and a Gemini scam detector.",
+            "description": "Built by a team of 4 at GLA University covering 4,847+ deduplicated welfare schemes. Currently offline while being repaired for redeployment.",
+            "whyThisProject": "Our uni gave us the task to make a tiny project in a team of 4, and it grew into a much larger civic-tech platform.",
             "techStack": [
                 "Python",
                 "Flask",
-                "MongoDB",
-                "Bootstrap",
-                "Groq LLaMA 3.3 70B"
+                "SQLite (FTS5)",
+                "Gemini API",
+                "Whisper STT",
+                "GitHub Actions"
             ],
             "features": [
-                "Real-time keyword search and 10-category filtering",
-                "Scheme Details in modal view",
-                "Rule-based conversational chatbot",
-                "AI-powered Fraud Detector (flags fake URLs and documents)"
+                "4,847+ deduplicated central and state schemes with SQLite FTS5 full-text search",
+                "Multi-dimensional eligibility filters and rules-first eligibility calculator",
+                "Voice-first Hindi/English RAG chatbot with 3-tier cascading STT",
+                "AI-powered scam & fake scheme URL/PDF detector"
             ],
             "challenges": [
                 "The frontend person was not available so I actually ended up hosting both backend and frontend on render, and the link remained saral-niti-backend!"
@@ -301,14 +420,12 @@
                 "Got to know how messy group projects can be, but at the same time you know who is gonna be on your team for the next hackathon."
             ],
             "futureIdeas": [
-                "Expand database from 50 to 700+ schemes",
-                "Live API integration (Data.gov.in)",
-                "Multilingual support"
+                "Fix deployment and bring live demo back online."
             ],
             "gallery": [],
             "links": {
-                "live": "https://saral-niti-backend.onrender.com/",
-                "github": ""
+                "live": "",
+                "github": "https://github.com/somyamaheshwari2612/Saral-Niti"
             },
             "relatedIds": [
                 "timeline-8"

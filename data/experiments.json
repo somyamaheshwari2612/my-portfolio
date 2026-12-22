@@ -1,20 +1,34 @@
 {
   "sectionMeta": {
     "title": "Side Quests",
-    "description": "Weekend hacks, prototypes, and UI experiments."
+    "description": "Hackathon prototypes, paused builds, and experiments I learned from."
   },
   "experiments": [
     {
-      "id": "exp-1",
-      "title": "Chatrix",
-      "description": "Thought of sharing my gossip with one AI to another, and hence brainstormed Chatrix.",
-      "techStack": ["React", "TypeScript", "Vite"],
+      "id": "exp-cyculus",
+      "title": "Cyculus (On Hiatus)",
+      "description": "Offline-first cycle tracker & bilingual clinician brief PWA built for recHERsion 2026 (ACM-W NITK Surathkal). Features Dexie.js local storage, 69 Vitest tests, and Utah Hive dataset evaluation.",
+      "techStack": ["TypeScript", "React", "Dexie.js", "Vitest", "Gemini API"],
+      "relatedIds": []
+    },
+    {
+      "id": "exp-cadence",
+      "title": "Cadence (Needs Backend Fix)",
+      "description": "India-aware exposure routing and CPCB air-quality forecast app using Open-Meteo and CAMS models. Currently optimizing cold-start data latency on Render.",
+      "techStack": ["TypeScript", "Open-Meteo", "CAMS", "Render"],
+      "relatedIds": []
+    },
+    {
+      "id": "exp-praman",
+      "title": "Praman (प्रमाण) — Top 10 Hackathon",
+      "description": "Built at TRAE Re Vibe Hackathon (GFG Office, Apr 2026). Aggregates scattered geo-tagged civic complaints into collective proof and accountability boards.",
+      "techStack": ["JavaScript", "HTML/CSS", "Civic Tech"],
       "relatedIds": []
     },
     {
       "id": "exp-anvay",
-      "title": "Anvay (अन्वय)",
-      "description": "Multi-agent AI that actually understands Hindi intent. Acts as an adaptive AI Coach that explains mistakes and learns from community feedback.",
+      "title": "Anvay (अन्वय) — On Hiatus",
+      "description": "Multi-agent AI coordinator for Hindi writing, grammar explanation, and learning. Paused after V1 (Google x Kaggle Capstone) to focus on Medhya and Spectre Paradox.",
       "techStack": [
         "React (Vite)",
         "TypeScript",
@@ -26,6 +40,13 @@
       "relatedIds": [
         "timeline-1"
       ]
+    },
+    {
+      "id": "exp-1",
+      "title": "Chatrix",
+      "description": "Thought of sharing my gossip with one AI to another, and hence brainstormed Chatrix — a local-first exported chat viewer concept.",
+      "techStack": ["React", "TypeScript", "Vite"],
+      "relatedIds": []
     }
   ]
 }

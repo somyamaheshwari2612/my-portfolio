@@ -7,7 +7,7 @@
         {
             "id": "faq-looking-for-opportunities",
             "question": "Are you looking for internships?",
-            "answer": "Yes! I'm currently looking for Winter 2026 internship opportunities where I can contribute, learn from experienced engineers, and continue building AI-powered products.",
+            "answer": "Yes! I'm open to 2027 AI/ML, Applied GenAI, and Full-Stack internship opportunities where I can build real products, learn from experienced engineers, and keep sharpening my fundamentals.",
             "category": "career",
             "featured": true,
             "tags": [
@@ -17,11 +17,13 @@
         },
         {
             "id": "faq-favorite-project",
-            "question": "Which project are you most proud of?",
-            "answer": "Right now, it's Somy Panchang. It brought me so close to my culture, the intricacies I might have never known if I had not made it, I'm proud of everything it taught me while building it.",
+            "question": "Which projects are you most proud of?",
+            "answer": "Medhya for the research rigor (turning a Hinglish healthcare idea into a leakage-free NLP benchmark submitted to MPCON 2027), Spectre Paradox for shipping a real studio storefront end to end, and Somy Panchang because it brought me closer to my culture.",
             "category": "projects",
             "featured": true,
             "tags": [
+                "medhya",
+                "spectre-paradox",
                 "somypanchang",
                 "projects"
             ]
@@ -41,7 +43,7 @@
         {
             "id": "faq-tech-stack",
             "question": "What's your go-to tech stack?",
-            "answer": "I primarily work with Python for backend and AI development, and JavaScript/TypeScript for web applications. I enjoy using modern tools like React, Node.js, FastAPI, and AI APIs.",
+            "answer": "Python for AI/ML and backends (FastAPI, ChromaDB, scikit-learn, sentence-transformers, Gemini API), and TypeScript/JavaScript for web products (Next.js, React, Tailwind CSS, Supabase PostgreSQL with RLS).",
             "category": "tech",
             "featured": false,
             "tags": [
@@ -52,7 +54,7 @@
         {
             "id": "faq-why-build",
             "question": "Why do you build so many different kinds of projects?",
-            "answer": "Most of my projects begin with a 'What if?' or 'Why doesn't this exist?' question rather than a technology. I enjoy exploring problems that make me curious, even if that means learning completely new tools along the way.",
+            "answer": "Most of my projects begin with a 'What if?' or 'Why doesn't this exist?' question rather than a technology. I enjoy exploring problems that make me curious, even if that means learning completely new tools along the way—and pausing the ones that don't deserve to be rushed.",
             "category": "mindset",
             "featured": true,
             "tags": [
@@ -63,7 +65,7 @@
         {
             "id": "faq-solo-team",
             "question": "Do you prefer working solo or in a team?",
-            "answer": "Both. I enjoy building solo because it lets me explore ideas quickly, but I also enjoy collaborative environments where different perspectives make the final product better.",
+            "answer": "Both. I build solo when I want to move fast from idea to deployed product (Spectre Paradox, OhMyPy, Somy Panchang), and I collaborate closely on deeper research and civic builds (Medhya, Saral Niti).",
             "category": "career",
             "featured": false,
             "tags": [
@@ -73,18 +75,19 @@
         {
             "id": "faq-learning-now",
             "question": "What are you learning these days?",
-            "answer": "Right now I'm strengthening my Machine Learning fundamentals while continuing to explore multi-agent AI systems, software architecture, and product design. I prefer learning by building rather than only watching courses.",
+            "answer": "After completing the FlyRank AI ML track and submitting our Medhya paper, I'm focused on stronger ML evaluation (holdouts, leakage-free splits, RAGAS), practical NLP, and making my deployed web apps faster and more reliable.",
             "category": "learning",
             "featured": true,
             "tags": [
                 "learning",
-                "machine-learning"
+                "machine-learning",
+                "rag"
             ]
         },
         {
             "id": "faq-contact",
             "question": "What's the best way to reach you?",
-            "answer": "LinkedIn and email are usually the fastest. If you've explored something on this site that sparked an idea, I'd genuinely love to hear about it.",
+            "answer": "LinkedIn and email (somyamaheshwari2006@gmail.com) are usually the fastest. If you've explored something on this site that sparked an idea, I'd genuinely love to hear about it.",
             "category": "contact",
             "featured": true,
             "tags": [
@@ -94,7 +97,7 @@
         {
             "id": "faq-this-site",
             "question": "Why does this portfolio feel different?",
-            "answer": "Because I wanted it to be more than a list of projects. Everything here is connected—from ideas and experiments to lessons learned—so the site reflects not only what I've built, but how I think.",
+            "answer": "Because I wanted it to be more than a list of projects. Everything here is connected—from shipped products and research benchmarks to paused side quests and honest lessons learned.",
             "category": "portfolio",
             "featured": true,
             "tags": [

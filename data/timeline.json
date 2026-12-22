@@ -5,6 +5,42 @@
     },
     "events": [
         {
+            "id": "timeline-medhya",
+            "date": "2026-12",
+            "title": "Submitted Medhya paper to MPCON 2027",
+            "description": "Completed a bilingual (English/Hinglish) reproductive health RAG pipeline and leakage-free seed-grouped NLP benchmark; submitted IEEE-format paper to MPCON 2027 (under review).",
+            "category": "project",
+            "importance": "major",
+            "tags": [
+                "AI",
+                "NLP",
+                "RAG",
+                "Research"
+            ],
+            "relatedIds": [
+                "project-medhya"
+            ],
+            "link": "https://github.com/somyamaheshwari2612/Medhya"
+        },
+        {
+            "id": "timeline-spectre-paradox",
+            "date": "2026-10",
+            "title": "Launched Spectre Paradox",
+            "description": "Shipped an independent Digital Solutions Studio storefront with Next.js 14, Supabase RLS, Admin Studio, and AI discovery endpoints.",
+            "category": "project",
+            "importance": "major",
+            "tags": [
+                "Full-Stack",
+                "Next.js",
+                "Supabase",
+                "Product"
+            ],
+            "relatedIds": [
+                "project-spectre-paradox"
+            ],
+            "link": "https://spectre-paradox.vercel.app/"
+        },
+        {
             "id": "timeline-1",
             "date": "2026-06",
             "title": "Started building Anvay",
@@ -17,9 +53,7 @@
                 "Multi-Agent",
                 "Hindi"
             ],
-            "relatedIds": [
-                "project-anvay"
-            ],
+            "relatedIds": [],
             "reflection": "This made me realize how different AI models have different reasoning capacities. After Anvay, I never thought of using just any model because of their generous rate limits, I started using them for their capabilities.",
             "link": "https://anvayai.vercel.app/"
         },
@@ -27,7 +61,7 @@
             "id": "timeline-2",
             "date": "2026-05",
             "title": "Started building OhMyPy",
-            "description": "It was getting hard for me to teach my sister python because from my perspective, the basics looked like child's play and insignificant. So I built something for beginngers like my sister. People who were new to the world of coding.",
+            "description": "It was getting hard for me to teach my sister python because from my perspective, the basics looked like child's play and insignificant. So I built something for beginners like my sister. People who were new to the world of coding.",
             "category": "project",
             "importance": "major",
             "tags": [
@@ -136,7 +170,7 @@
             "relatedIds": [
                 "project-saral-niti"
             ],
-            "link": "https://saral-niti-backend.onrender.com/"
+            "link": "https://github.com/somyamaheshwari2612/Saral-Niti"
         }
     ]
 }

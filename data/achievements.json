@@ -18,7 +18,16 @@
                     "id": "ach-btech",
                     "title": "Started B.Tech (Hons.) CSE - AI & Analytics",
                     "date": "2025-08-18",
-                    "description": "Offically started my UG Course"
+                    "description": "Officially started my UG Course at GLA University, Mathura."
+                },
+                {
+                    "id": "ach-medhya-paper",
+                    "title": "Submitted IEEE Paper to MPCON 2027 (Medhya)",
+                    "date": "2026-12",
+                    "description": "Submitted our bilingual (English & Hinglish) reproductive health RAG and leakage-free intent classification benchmark paper to MPCON 2027 (status: under review).",
+                    "relatedIds": [
+                        "project-medhya"
+                    ]
                 }
             ]
         },
@@ -43,9 +52,9 @@
                 },
                 {
                     "id": "ach-built-anvay",
-                    "title": "Built Anvay",
+                    "title": "Built Anvay V1",
                     "date": "2026-06",
-                    "description": "Built its V1 for Google x Kaggle Capstone",
+                    "description": "Built its V1 for Google x Kaggle Capstone (currently on hiatus).",
                     "relatedIds": [
                         "exp-anvay"
                     ]
@@ -54,7 +63,16 @@
                     "id": "ach-portfolio",
                     "title": "Built portfolio system",
                     "date": "2026-07-03",
-                    "description": "Started building it, it might be completed when I would be gone 🥀"
+                    "description": "Started building it, synced it up properly in Dec 2026 to reflect what I actually keep building."
+                },
+                {
+                    "id": "ach-spectre-paradox",
+                    "title": "Shipped Spectre Paradox (59 Free PDF Downloads)",
+                    "date": "2026-12",
+                    "description": "Launched my independent digital solutions studio with 18 published printables (15 free, 3 paid), 3 digital tools, 1 beta SaaS, and 59 free PDF downloads.",
+                    "relatedIds": [
+                        "project-spectre-paradox"
+                    ]
                 }
             ]
         },
@@ -73,9 +91,12 @@
                 },
                 {
                     "id": "ach-hackathon",
-                    "title": "TRAE Re Vibe Hackathon at GFG office",
+                    "title": "Top 10 — TRAE Re Vibe Hackathon at GFG Office",
                     "date": "2026-04-28",
-                    "description": "From confusion to clarity… and somehow, to the Top 10. We built Praman (प्रमाण) — a platform that turns scattered civic complaints into collective proof and public accountability. What started as “we just want to build something meaningful” turned into a system that asks a simple question: If multiple people see the same problem… why is it still ignored?"
+                    "description": "From confusion to clarity… and somehow, to the Top 10. We built Praman (प्रमाण) — a platform that turns scattered civic complaints into collective proof and public accountability.",
+                    "relatedIds": [
+                        "exp-praman"
+                    ]
                 }
             ]
         },
@@ -85,9 +106,9 @@
             "achievements": [
                 {
                     "id": "ach-first-internship",
-                    "title": "First internship",
-                    "date": "2026-07-01",
-                    "description": "Machine Learning Engineering Intern at FlyRank AI for July Cohort"
+                    "title": "Completed ML Engineering Internship — FlyRank AI",
+                    "date": "2026-09-09",
+                    "description": "Completed the remote Machine Learning Track (July–September 2026 cohort) working on real search & analytics data with Python, scikit-learn, sentence-transformers, and HDBSCAN. Capstone ML-CAP-01 (Google Search Ranking & Discoverability) was officially approved with Certificate of Completion."
                 }
             ]
         }

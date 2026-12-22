@@ -1,15 +1,24 @@
 {
     "sectionMeta": {
         "title": "Thoughts",
-        "description": "Writing about code, design, and building things."
+        "description": "Short field notes on building, evaluating, and shipping things."
     },
     "blogs": [
         {
-            "id": "blog-1",
-            "title": "My first thought",
-            "date": "July 4, 2026",
-            "summary": "This is a placeholder blog post. Once I start writing, my actual posts will appear here.",
-            "tags": ["Writing", "Testing"]
+            "id": "blog-medhya-leakage",
+            "title": "Why Our 98% Hinglish ML Accuracy Was a Mirage",
+            "date": "December 2026",
+            "summary": "While benchmarking Medhya on synthetic Hinglish reproductive health queries, splitting by paraphrase gave ~98% subtopic accuracy. Switching to strict seed-grouped splits dropped MuRIL to 50.3% on unseen synthetic seeds and 34.1% on real queries (n=86) — teaching me more about evaluation rigor than any textbook.",
+            "tags": ["ML Evaluation", "NLP", "Medhya", "Research"],
+            "link": "https://github.com/somyamaheshwari2612/Medhya"
+        },
+        {
+            "id": "blog-spectre-shipping",
+            "title": "Notes After Shipping Spectre Paradox (59 Downloads In)",
+            "date": "December 2026",
+            "summary": "Building a real storefront changed what I cared about: Row Level Security in Supabase, rate-limiting Gemini SEO generation (10 RPM / 450 RPD) with mandatory human checks, and making sure /llms.txt and /sitemap.xml stay accurate automatically.",
+            "tags": ["Full-Stack", "Product", "Spectre Paradox"],
+            "link": "https://spectre-paradox.vercel.app/"
         }
     ]
 }

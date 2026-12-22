@@ -1,15 +1,15 @@
 {
     "id": "somya-core-profile",
-    "siteName": "tbd",
+    "siteName": "Somya Maheshwari",
     "name": "Somya Maheshwari",
     "avatarUrl": "/assets/images/somya.png",
     "tagline": "If you can't find it, make it ✦",
     "shortTagline": "Computer Science student building AI-powered products from curiosity.",
     "bio": "I enjoy chasing ideas that refuse to leave me alone. Most of them begin as simple questions, grow into experiments, and occasionally become products that people use. I'm currently studying Computer Science, exploring AI, and documenting the journey one project at a time.",
     "currentFocus": {
-        "building": "My own portfolio",
-        "learning": "Machine Learning",
-        "lookingFor": "Winter 2026 internships",
+        "building": "Spectre Paradox & upgrading Saral Niti",
+        "learning": "Applied NLP, RAG Evaluation & Machine Learning",
+        "lookingFor": "2027 AI/ML & Full-Stack Internships",
         "currentlyReading": "Designing Data-Intensive Applications",
         "currentlyWondering": "How can I make my own Jarvis? I wonder if Iron man could see the future?"
     },

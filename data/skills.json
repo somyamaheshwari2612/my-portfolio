@@ -13,9 +13,18 @@
                     "name": "Python",
                     "level": "advanced",
                     "relatedIds": [
-                        "project-anvay",
-                        "project-saral-niti",
-                        "project-butterfly-paradox"
+                        "project-medhya",
+                        "project-ohmypy",
+                        "project-saral-niti"
+                    ]
+                },
+                {
+                    "id": "skill-sql",
+                    "name": "SQL",
+                    "level": "intermediate",
+                    "relatedIds": [
+                        "project-spectre-paradox",
+                        "project-saral-niti"
                     ]
                 },
                 {
@@ -23,7 +32,8 @@
                     "name": "TypeScript",
                     "level": "intermediate",
                     "relatedIds": [
-                        "project-anvay",
+                        "project-spectre-paradox",
+                        "project-somy-panchang",
                         "project-cozync"
                     ]
                 },
@@ -38,8 +48,9 @@
                     "name": "JavaScript",
                     "level": "intermediate",
                     "relatedIds": [
-                        "project-anvay",
-                        "project-cozync"
+                        "project-ohmypy",
+                        "project-deluludose",
+                        "project-butterfly-paradox"
                     ]
                 },
                 {
@@ -67,13 +78,31 @@
             "name": "Artificial Intelligence",
             "skills": [
                 {
+                    "id": "skill-rag",
+                    "name": "RAG & ChromaDB",
+                    "level": "intermediate",
+                    "relatedIds": [
+                        "project-medhya",
+                        "project-saral-niti"
+                    ]
+                },
+                {
+                    "id": "skill-nlp-eval",
+                    "name": "MuRIL / Hugging Face & RAGAS",
+                    "level": "intermediate",
+                    "relatedIds": [
+                        "project-medhya"
+                    ]
+                },
+                {
                     "id": "skill-google-gemini",
                     "name": "Google Gemini",
                     "level": "advanced",
                     "relatedIds": [
-                        "project-anvay",
-                        "project-deluludose",
-                        "project-butterfly-paradox"
+                        "project-medhya",
+                        "project-spectre-paradox",
+                        "project-ohmypy",
+                        "project-deluludose"
                     ]
                 },
                 {
@@ -81,18 +110,10 @@
                     "name": "Prompt Engineering",
                     "level": "advanced",
                     "relatedIds": [
-                        "project-anvay",
-                        "project-deluludose",
-                        "project-butterfly-paradox",
-                        "project-saral-niti"
-                    ]
-                },
-                {
-                    "id": "skill-multi-agent-systems",
-                    "name": "Multi-Agent Systems",
-                    "level": "intermediate",
-                    "relatedIds": [
-                        "project-anvay"
+                        "project-medhya",
+                        "project-spectre-paradox",
+                        "project-ohmypy",
+                        "project-deluludose"
                     ]
                 },
                 {
@@ -100,8 +121,9 @@
                     "name": "LLM Application Development",
                     "level": "intermediate",
                     "relatedIds": [
-                        "project-anvay",
-                        "project-deluludose",
+                        "project-medhya",
+                        "project-spectre-paradox",
+                        "project-ohmypy",
                         "project-butterfly-paradox"
                     ]
                 }
@@ -116,7 +138,9 @@
                     "name": "Next.js",
                     "level": "intermediate",
                     "relatedIds": [
-                        "project-anvay",
+                        "project-spectre-paradox",
+                        "project-ohmypy",
+                        "project-somy-panchang",
                         "project-cozync"
                     ]
                 },
@@ -125,7 +149,8 @@
                     "name": "React",
                     "level": "intermediate",
                     "relatedIds": [
-                        "project-anvay",
+                        "project-spectre-paradox",
+                        "project-ohmypy",
                         "project-cozync"
                     ]
                 },
@@ -134,8 +159,9 @@
                     "name": "Tailwind CSS",
                     "level": "intermediate",
                     "relatedIds": [
-                        "project-anvay",
-                        "project-cozync"
+                        "project-spectre-paradox",
+                        "project-ohmypy",
+                        "project-somy-panchang"
                     ]
                 }
             ]
@@ -145,19 +171,30 @@
             "name": "Backend & APIs",
             "skills": [
                 {
+                    "id": "skill-fastapi",
+                    "name": "FastAPI",
+                    "level": "intermediate",
+                    "relatedIds": [
+                        "project-medhya"
+                    ]
+                },
+                {
                     "id": "skill-rest-apis",
                     "name": "REST APIs",
                     "level": "intermediate",
                     "relatedIds": [
-                        "project-anvay",
-                        "project-cozync"
+                        "project-medhya",
+                        "project-spectre-paradox",
+                        "project-saral-niti"
                     ]
                 },
                 {
                     "id": "skill-supabase",
-                    "name": "Supabase",
+                    "name": "Supabase (PostgreSQL, RLS)",
                     "level": "intermediate",
-                    "relatedIds": []
+                    "relatedIds": [
+                        "project-spectre-paradox"
+                    ]
                 }
             ]
         },
@@ -170,8 +207,8 @@
                     "name": "Git",
                     "level": "intermediate",
                     "relatedIds": [
-                        "project-anvay",
-                        "project-cozync",
+                        "project-medhya",
+                        "project-spectre-paradox",
                         "project-saral-niti"
                     ]
                 },
@@ -180,9 +217,25 @@
                     "name": "GitHub",
                     "level": "intermediate",
                     "relatedIds": [
-                        "project-anvay",
-                        "project-cozync",
-                        "project-saral-niti"
+                        "project-medhya",
+                        "project-ohmypy",
+                        "project-somy-panchang"
+                    ]
+                },
+                {
+                    "id": "skill-pytest",
+                    "name": "Pytest",
+                    "level": "intermediate",
+                    "relatedIds": [
+                        "project-medhya"
+                    ]
+                },
+                {
+                    "id": "skill-pyodide",
+                    "name": "Pyodide & Web Workers",
+                    "level": "intermediate",
+                    "relatedIds": [
+                        "project-ohmypy"
                     ]
                 },
                 {
@@ -190,11 +243,9 @@
                     "name": "VS Code",
                     "level": "advanced",
                     "relatedIds": [
-                        "project-anvay",
-                        "project-cozync",
-                        "project-deluludose",
-                        "project-butterfly-paradox",
-                        "project-saral-niti"
+                        "project-medhya",
+                        "project-spectre-paradox",
+                        "project-ohmypy"
                     ]
                 },
                 {
@@ -202,7 +253,6 @@
                     "name": "Figma",
                     "level": "beginner",
                     "relatedIds": [
-                        "project-anvay",
                         "project-cozync"
                     ]
                 }
@@ -217,11 +267,9 @@
                     "name": "Product Thinking",
                     "level": "advanced",
                     "relatedIds": [
-                        "project-anvay",
-                        "project-cozync",
-                        "project-deluludose",
-                        "project-butterfly-paradox",
-                        "project-saral-niti"
+                        "project-spectre-paradox",
+                        "project-ohmypy",
+                        "project-somy-panchang"
                     ]
                 },
                 {
@@ -229,7 +277,7 @@
                     "name": "Rapid Prototyping",
                     "level": "advanced",
                     "relatedIds": [
-                        "project-anvay",
+                        "project-ohmypy",
                         "project-cozync",
                         "project-deluludose"
                     ]
@@ -239,7 +287,8 @@
                     "name": "UI/UX Design",
                     "level": "intermediate",
                     "relatedIds": [
-                        "project-anvay",
+                        "project-spectre-paradox",
+                        "project-somy-panchang",
                         "project-cozync"
                     ]
                 },
@@ -248,11 +297,9 @@
                     "name": "Problem Solving",
                     "level": "advanced",
                     "relatedIds": [
-                        "project-anvay",
-                        "project-cozync",
-                        "project-deluludose",
-                        "project-butterfly-paradox",
-                        "project-saral-niti"
+                        "project-medhya",
+                        "project-spectre-paradox",
+                        "project-ohmypy"
                     ]
                 }
             ]

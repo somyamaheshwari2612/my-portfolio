@@ -1,7 +1,7 @@
 {
   "sectionMeta": {
     "title": "Learning Log",
-    "description": "What I'm studying right now."
+    "description": "What I'm studying, testing, and unlearning right now."
   },
   "categories": [
     {
@@ -11,16 +11,16 @@
         {
           "id": "learn-ml",
           "title": "Machine Learning Fundamentals",
-          "status": "Exploring",
+          "status": "Practicing",
           "why": "To build a stronger foundation before diving deeper into modern AI and ML systems.",
-          "takeaways": "Develop an intuition for how machine learning models learn and make decisions."
+          "takeaways": "Working with messy search data at FlyRank AI taught me to frame outputs as directional decision support, use real holdout splits, and keep baselines fair."
         },
         {
           "id": "learn-multi-agent",
           "title": "Multi-Agent Systems",
-          "status": "Exploring",
-          "why": "Because of Anvay. I wanted to understand how different AI agents could collaborate to solve complex reasoning tasks.",
-          "takeaways": ""
+          "status": "Paused",
+          "why": "Started with Anvay to explore how specialized agents can collaborate on Hindi writing and learning.",
+          "takeaways": "Different models have very different reasoning strengths — routing by task matters more than chasing generous rate limits."
         }
       ]
     },
@@ -30,10 +30,10 @@
       "topics": [
         {
           "id": "learn-arch",
-          "title": "Software Architecture",
-          "status": "Exploring",
-          "why": "To build scalable apps. Specifically focusing on JSON-first design, modular systems, and data modeling.",
-          "takeaways": ""
+          "title": "Software Architecture & Security",
+          "status": "Practicing",
+          "why": "To build apps that stay maintainable after launch day — JSON-driven data schemas, RLS policies, and isolated runtimes.",
+          "takeaways": "Validating data with Zod, locking down admin mutations with Supabase RLS, and isolating Pyodide inside a Web Worker saved countless debugging hours."
         }
       ]
     },
@@ -43,22 +43,38 @@
       "topics": [
         {
           "id": "learn-portfolio-design",
-          "title": "Portfolio & UX Design",
-          "status": "Exploring",
-          "why": "Because of this portfolio! It took me so much time to decide which piece to fit where, making me realize design is a deliberate process.",
-          "takeaways": ""
+          "title": "Portfolio, SEO & Product Operations",
+          "status": "Practicing",
+          "why": "Built Spectre Paradox and this portfolio to learn what happens after you hit deploy.",
+          "takeaways": "Real users care about fast, honest pages, working links, and clean admin/SEO flows far more than flashy animations."
         }
       ]
     },
     {
       "id": "learn-cat-cs",
       "name": "Computer Science",
-      "topics": []
+      "topics": [
+        {
+          "id": "learn-nlp-eval",
+          "title": "Leakage-Free NLP Evaluation",
+          "status": "Practicing",
+          "why": "Learned the hard way while benchmarking Medhya on synthetic vs. real Hinglish queries.",
+          "takeaways": "Split synthetic datasets by seed, not by paraphrase. Headline accuracy means nothing if near-duplicate paraphrases leak across train and test."
+        }
+      ]
     },
     {
       "id": "learn-cat-personal",
       "name": "Personal Development",
-      "topics": []
+      "topics": [
+        {
+          "id": "learn-shipping-honestly",
+          "title": "Shipping Honestly & Pruning",
+          "status": "Practicing",
+          "why": "It's tempting to list every half-finished experiment on a resume or portfolio.",
+          "takeaways": "Keeping only live, defensible work front and center — and honestly parking paused prototypes — builds way more confidence and trust."
+        }
+      ]
     }
   ]
 }
